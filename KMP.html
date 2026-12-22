@@ -1,0 +1,2828 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>K M Parmar — ગુજરાત કોર્ટ પોર્ટલ (Limitation &amp; Remedies)</title>
+<style>
+  :root {
+    --black: #050811;
+    --black-soft: #0f172a;
+    --black-mid: #1e293b;
+    --muted: #475569;
+    --blue-deep: #172554;
+    --blue-dark: #1e3a8a;
+    --blue: #1d4ed8;
+    --blue-bright: #2563eb;
+    --blue-light: #60a5fa;
+    --blue-tint-border: #93c5fd;
+    --blue-tint-strong: #dbeafe;
+    --blue-tint: #eff6ff;
+    --white: #ffffff;
+    --bg: #f4f7fc;
+    --surface: #f8fafc;
+    --border: #cbd5e1;
+    --border-soft: #e2e8f0;
+    --shadow-sm: 0 2px 8px rgba(5, 8, 17, 0.06);
+    --shadow-md: 0 8px 24px rgba(5, 8, 17, 0.10);
+    --shadow-lg: 0 18px 42px rgba(5, 8, 17, 0.24);
+  }
+
+  *, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', 'Noto Sans Gujarati', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--black-soft);
+    line-height: 1.62;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* ===== Sticky Header (Black + Blue Accent) ===== */
+  header {
+    background: var(--black);
+    color: var(--white);
+    border-bottom: 3px solid var(--blue-bright);
+    box-shadow: 0 4px 16px rgba(5, 8, 17, 0.22);
+    position: sticky;
+    top: 0;
+    z-index: 200;
+  }
+
+  .header-inner {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 14px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    text-decoration: none;
+    color: var(--white);
+  }
+
+  .brand-mark {
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, var(--blue), var(--blue-dark));
+    border: 1px solid var(--blue-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    flex-shrink: 0;
+  }
+
+  .brand h1 {
+    font-size: 1.22rem;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    line-height: 1.25;
+  }
+
+  .brand p {
+    font-size: 0.8rem;
+    color: var(--blue-tint-strong);
+    margin-top: 2px;
+  }
+
+  .nav-bar {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .nav-tab {
+    background: transparent;
+    color: var(--white);
+    border: 1.5px solid rgba(255, 255, 255, 0.22);
+    padding: 8px 13px;
+    border-radius: 8px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .nav-tab:hover {
+    border-color: var(--blue-light);
+    background: rgba(37, 99, 235, 0.18);
+  }
+
+  .nav-tab.active {
+    background: var(--blue);
+    border-color: var(--blue-light);
+    color: var(--white);
+  }
+
+  .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  /* ===== Buttons ===== */
+  .btn {
+    border: none;
+    padding: 9px 15px;
+    border-radius: 8px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    text-decoration: none;
+  }
+
+  .btn-help {
+    background: var(--white);
+    color: var(--black);
+    border: 1.5px solid var(--white);
+  }
+  .btn-help:hover {
+    background: var(--blue-tint-strong);
+    border-color: var(--blue-tint-strong);
+  }
+
+  .btn-print {
+    background: var(--blue);
+    color: var(--white);
+    border: 1.5px solid var(--blue-light);
+  }
+  .btn-print:hover {
+    background: var(--blue-dark);
+  }
+
+  .btn-primary {
+    background: var(--blue);
+    color: var(--white);
+    padding: 13px 20px;
+    font-size: 1rem;
+  }
+  .btn-primary:hover {
+    background: var(--blue-dark);
+  }
+
+  .btn-black {
+    background: var(--black-soft);
+    color: var(--white);
+    padding: 12px 18px;
+    font-size: 0.95rem;
+  }
+  .btn-black:hover {
+    background: var(--blue-dark);
+  }
+
+  .btn-outline {
+    background: var(--white);
+    color: var(--black-soft);
+    border: 1.5px solid var(--black-soft);
+    padding: 10px 16px;
+  }
+  .btn-outline:hover {
+    background: var(--black-soft);
+    color: var(--white);
+  }
+
+  .btn-secondary {
+    background: var(--border-soft);
+    color: var(--black-soft);
+    border: 1.5px solid var(--border);
+    padding: 10px 16px;
+  }
+  .btn-secondary:hover {
+    background: var(--border);
+  }
+
+  .btn-full {
+    width: 100%;
+  }
+
+  /* ===== Views & Container ===== */
+  main {
+    flex: 1;
+  }
+
+  .container {
+    max-width: 1080px;
+    margin: 24px auto;
+    padding: 0 16px;
+  }
+
+  .container-narrow {
+    max-width: 980px;
+  }
+
+  .page-view {
+    display: none;
+    animation: fadeSlide 0.22s ease;
+  }
+
+  .page-view.active {
+    display: block;
+  }
+
+  @keyframes fadeSlide {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Top Sub-section Bar */
+  .sub-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--border-soft);
+  }
+
+  .back-btn {
+    background: var(--white);
+    color: var(--black-soft);
+    border: 1.5px solid var(--black-soft);
+    padding: 7px 14px;
+    border-radius: 8px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .back-btn:hover {
+    background: var(--black-soft);
+    color: var(--white);
+  }
+
+  .section-crumb {
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: var(--blue-dark);
+    background: var(--blue-tint);
+    border: 1px solid var(--blue-tint-border);
+    padding: 5px 12px;
+    border-radius: 999px;
+  }
+
+  /* ===== HOMEPAGE ===== */
+  .hero-banner {
+    background: linear-gradient(135deg, var(--black) 0%, var(--black-soft) 52%, var(--blue-dark) 100%);
+    color: var(--white);
+    border-radius: 16px;
+    padding: 40px 32px;
+    margin-bottom: 28px;
+    border: 1px solid var(--blue-dark);
+    box-shadow: var(--shadow-md);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-banner::after {
+    content: "";
+    position: absolute;
+    right: -60px;
+    top: -60px;
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(59, 130, 246, 0.28) 0%, rgba(59, 130, 246, 0) 70%);
+    pointer-events: none;
+  }
+
+  .hero-pill {
+    display: inline-block;
+    background: rgba(37, 99, 235, 0.28);
+    border: 1px solid var(--blue-light);
+    color: var(--blue-tint-strong);
+    font-size: 0.82rem;
+    font-weight: 700;
+    padding: 5px 14px;
+    border-radius: 999px;
+    margin-bottom: 14px;
+    letter-spacing: 0.3px;
+  }
+
+  .hero-banner h2 {
+    font-size: 1.95rem;
+    line-height: 1.3;
+    font-weight: 800;
+    margin-bottom: 12px;
+    max-width: 780px;
+  }
+
+  .hero-banner p {
+    font-size: 1.02rem;
+    color: var(--blue-tint-strong);
+    max-width: 760px;
+    line-height: 1.65;
+  }
+
+  .portal-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+    gap: 22px;
+    margin-bottom: 24px;
+  }
+
+  .portal-card {
+    background: var(--white);
+    border: 2px solid var(--black-soft);
+    border-radius: 14px;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .portal-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 6px;
+    background: var(--blue);
+  }
+
+  .portal-card.card-alt::before {
+    background: var(--black);
+  }
+
+  .portal-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--blue);
+    box-shadow: var(--shadow-md);
+  }
+
+  .portal-card-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+  }
+
+  .portal-icon {
+    width: 54px;
+    height: 54px;
+    border-radius: 12px;
+    background: var(--blue-tint);
+    border: 1.5px solid var(--blue-tint-border);
+    color: var(--blue-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.65rem;
+  }
+
+  .portal-card.card-alt .portal-icon {
+    background: var(--black-soft);
+    border-color: var(--black-soft);
+    color: var(--white);
+  }
+
+  .portal-num {
+    font-size: 0.85rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: var(--white);
+    background: var(--black-soft);
+    padding: 4px 12px;
+    border-radius: 999px;
+  }
+
+  .portal-card h3 {
+    font-size: 1.38rem;
+    color: var(--black);
+    margin-bottom: 6px;
+    font-weight: 800;
+  }
+
+  .portal-en {
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: var(--blue);
+    margin-bottom: 12px;
+    display: block;
+  }
+
+  .portal-desc {
+    color: var(--muted);
+    font-size: 0.96rem;
+    margin-bottom: 16px;
+  }
+
+  .feature-list {
+    list-style: none;
+    margin-bottom: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .feature-list li {
+    font-size: 0.91rem;
+    color: var(--black-soft);
+    padding: 7px 11px;
+    background: var(--surface);
+    border-left: 3px solid var(--blue);
+    border-radius: 5px;
+  }
+
+  .portal-card.card-alt .feature-list li {
+    border-left-color: var(--black-soft);
+  }
+
+  .workflow-strip {
+    background: var(--white);
+    border: 1.5px solid var(--border);
+    border-left: 5px solid var(--blue);
+    border-radius: 12px;
+    padding: 20px 22px;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .workflow-strip h4 {
+    color: var(--black);
+    font-size: 1.05rem;
+    margin-bottom: 10px;
+  }
+
+  .workflow-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 12px;
+  }
+
+  .wf-box {
+    background: var(--blue-tint);
+    border: 1px solid var(--blue-tint-strong);
+    padding: 12px 14px;
+    border-radius: 8px;
+    font-size: 0.92rem;
+    color: var(--black-soft);
+  }
+
+  .wf-box strong {
+    color: var(--blue-dark);
+    display: block;
+    margin-bottom: 2px;
+  }
+
+  /* ===== Shared Cards ===== */
+  .card {
+    background: var(--white);
+    border-radius: 12px;
+    box-shadow: var(--shadow-sm);
+    padding: 24px;
+    margin-bottom: 22px;
+    border: 1.5px solid var(--border);
+  }
+
+  .card-title {
+    font-size: 1.18rem;
+    color: var(--black);
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--black-soft);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 800;
+  }
+
+  .section-hero-bar {
+    background: var(--black-soft);
+    color: var(--white);
+    border-left: 6px solid var(--blue-bright);
+    border-radius: 12px;
+    padding: 18px 22px;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .section-hero-bar h2 {
+    font-size: 1.38rem;
+    font-weight: 800;
+    margin-bottom: 4px;
+  }
+
+  .section-hero-bar p {
+    font-size: 0.9rem;
+    color: var(--blue-tint-strong);
+  }
+
+  /* ===== LIMITATION CALCULATOR ===== */
+  .step-badge {
+    background: var(--blue);
+    color: var(--white);
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.88rem;
+    font-weight: 800;
+    flex-shrink: 0;
+  }
+
+  .form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 18px;
+    margin-bottom: 18px;
+  }
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  label {
+    font-weight: 700;
+    font-size: 0.94rem;
+    color: var(--black);
+  }
+
+  .hint {
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+
+  select, input[type="date"], input[type="number"], input[type="text"] {
+    padding: 10px 12px;
+    border: 1.5px solid var(--border);
+    border-radius: 8px;
+    font-size: 0.96rem;
+    background: var(--white);
+    color: var(--black-soft);
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+
+  select:focus, input:focus {
+    outline: none;
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.16);
+  }
+
+  .case-info-box {
+    background: var(--blue-tint);
+    border: 1px solid var(--blue-tint-border);
+    border-left: 5px solid var(--blue);
+    padding: 14px 16px;
+    border-radius: 8px;
+    margin-bottom: 22px;
+    font-size: 0.94rem;
+    color: var(--black-soft);
+  }
+
+  .case-info-box strong {
+    color: var(--blue-dark);
+  }
+
+  .toggle-section {
+    background: var(--surface);
+    border: 1.5px dashed var(--border);
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 16px;
+  }
+
+  .checkbox-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    font-weight: 700;
+    color: var(--black-soft);
+  }
+
+  .checkbox-row input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--blue);
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  .conditional-fields {
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border-soft);
+    display: none;
+  }
+
+  .conditional-fields.active {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+  }
+
+  #resultCard {
+    display: none;
+    border: 2px solid var(--black-soft);
+  }
+
+  .result-hero {
+    background: linear-gradient(135deg, var(--black), var(--blue-dark) 62%, var(--blue));
+    color: var(--white);
+    padding: 24px 20px;
+    border-radius: 10px;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .result-hero .label {
+    font-size: 0.94rem;
+    color: var(--blue-tint-strong);
+    font-weight: 600;
+  }
+
+  .result-hero .final-date {
+    font-size: 2.1rem;
+    font-weight: 800;
+    margin: 6px 0;
+    letter-spacing: 0.6px;
+  }
+
+  .result-hero .day-name {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--white);
+  }
+
+  .table-wrap {
+    overflow-x: auto;
+  }
+
+  .breakdown-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 6px;
+    min-width: 560px;
+  }
+
+  .breakdown-table th, .breakdown-table td {
+    padding: 12px;
+    border-bottom: 1px solid var(--border-soft);
+    text-align: left;
+    font-size: 0.94rem;
+  }
+
+  .breakdown-table th {
+    background: var(--black-soft);
+    color: var(--white);
+    font-weight: 700;
+  }
+
+  .breakdown-table tr.final-row td {
+    background: var(--blue-tint-strong);
+    font-weight: 800;
+    color: var(--black);
+    font-size: 1.03rem;
+    border-top: 2px solid var(--blue);
+    border-bottom: 2px solid var(--blue);
+  }
+
+  .alert {
+    padding: 13px 16px;
+    border-radius: 8px;
+    margin-top: 14px;
+    font-size: 0.93rem;
+    border: 1.5px solid;
+    border-left-width: 5px;
+  }
+
+  /* Blue / Black / White Alerts */
+  .alert-info {
+    background: var(--blue-tint);
+    border-color: var(--blue-tint-border);
+    border-left-color: var(--blue);
+    color: var(--blue-deep);
+  }
+
+  .alert-danger {
+    background: var(--black-soft);
+    border-color: var(--black);
+    border-left-color: var(--blue-bright);
+    color: var(--white);
+  }
+
+  .alert-warning {
+    background: var(--white);
+    border-color: var(--black-soft);
+    border-left-color: var(--black);
+    color: var(--black);
+  }
+
+  .action-row {
+    display: flex;
+    gap: 10px;
+    margin-top: 18px;
+    flex-wrap: wrap;
+  }
+
+  /* ===== COURT ORDER REMEDIES ===== */
+  .intro-box {
+    background: var(--white);
+    border: 1.5px solid var(--border);
+    border-left: 5px solid var(--black-soft);
+    padding: 18px 20px;
+    border-radius: 12px;
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 18px;
+  }
+
+  .intro-box h3 {
+    font-size: 1.08rem;
+    color: var(--black);
+    margin-bottom: 10px;
+  }
+
+  .glossary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 10px;
+  }
+
+  .glossary-item {
+    background: var(--blue-tint);
+    border: 1px solid var(--blue-tint-strong);
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-size: 0.88rem;
+    color: var(--black-soft);
+  }
+
+  .glossary-item strong {
+    color: var(--blue-dark);
+  }
+
+  .finder-box {
+    background: var(--white);
+    border: 2px solid var(--blue);
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .finder-box h3 {
+    color: var(--black);
+    font-size: 1.16rem;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .finder-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 14px;
+    margin-bottom: 14px;
+  }
+
+  .form-select {
+    width: 100%;
+  }
+
+  .provision-preview {
+    background: var(--blue-tint);
+    border: 1px solid var(--blue-tint-border);
+    border-left: 4px solid var(--blue);
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    margin-bottom: 14px;
+    color: var(--blue-deep);
+  }
+
+  .finder-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .finder-result {
+    display: none;
+    margin-top: 18px;
+    border-top: 2px dashed var(--border);
+    padding-top: 16px;
+  }
+
+  .finder-result.show {
+    display: block;
+  }
+
+  .result-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+    margin-top: 12px;
+  }
+
+  .result-item {
+    background: var(--surface);
+    border: 1.5px solid var(--border-soft);
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 0.93rem;
+  }
+
+  .result-item .r-label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--muted);
+    margin-bottom: 4px;
+  }
+
+  .result-item.r-forum {
+    background: var(--blue);
+    border-color: var(--blue-dark);
+    color: var(--white);
+    font-weight: 700;
+  }
+
+  .result-item.r-forum .r-label {
+    color: var(--blue-tint-strong);
+  }
+
+  .result-item.r-note {
+    grid-column: 1 / -1;
+    background: var(--white);
+    border: 1.5px solid var(--black-soft);
+    border-left: 5px solid var(--black);
+    color: var(--black);
+  }
+
+  .result-item.r-note .r-label {
+    color: var(--black);
+  }
+
+  .controls {
+    background: var(--white);
+    padding: 16px;
+    border-radius: 12px;
+    border: 1.5px solid var(--border);
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .search-input {
+    width: 100%;
+    padding: 12px 14px;
+  }
+
+  .tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .tab-btn {
+    padding: 8px 15px;
+    border-radius: 999px;
+    border: 1.5px solid var(--border);
+    background: var(--white);
+    color: var(--black-soft);
+    font-weight: 700;
+    font-size: 0.88rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .tab-btn:hover {
+    border-color: var(--blue);
+    color: var(--blue);
+  }
+
+  .tab-btn.active {
+    background: var(--black-soft);
+    color: var(--white);
+    border-color: var(--black-soft);
+  }
+
+  .cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 16px;
+  }
+
+  .remedy-card {
+    background: var(--white);
+    border-radius: 12px;
+    padding: 18px;
+    border: 1.5px solid var(--border);
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .remedy-card:hover {
+    border-color: var(--blue);
+    box-shadow: var(--shadow-md);
+  }
+
+  .badge-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .badge {
+    font-size: 0.77rem;
+    font-weight: 800;
+    padding: 4px 10px;
+    border-radius: 999px;
+  }
+
+  /* Strict Blue / Black / White Badges */
+  .badge-civil {
+    background: var(--blue-tint-strong);
+    color: var(--blue-dark);
+    border: 1px solid var(--blue-tint-border);
+  }
+  .badge-criminal {
+    background: var(--black-soft);
+    color: var(--white);
+    border: 1px solid var(--black);
+  }
+  .badge-district {
+    background: var(--blue);
+    color: var(--white);
+    border: 1px solid var(--blue-dark);
+  }
+  .badge-special {
+    background: var(--white);
+    color: var(--black);
+    border: 1.5px solid var(--black);
+  }
+
+  .law-tag {
+    font-size: 0.79rem;
+    color: var(--muted);
+    font-weight: 700;
+  }
+
+  .remedy-card h3 {
+    font-size: 1.06rem;
+    color: var(--black);
+    line-height: 1.42;
+  }
+
+  .info-row {
+    font-size: 0.91rem;
+    padding: 7px 10px;
+    border-radius: 6px;
+    background: var(--surface);
+    border: 1px solid var(--border-soft);
+  }
+
+  .forum-highlight {
+    background: var(--blue-tint-strong);
+    border: 1px solid var(--blue-tint-border);
+    border-left: 4px solid var(--blue);
+    color: var(--blue-deep);
+    font-weight: 700;
+  }
+
+  .note-box {
+    background: var(--white);
+    color: var(--black);
+    padding: 8px 10px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--black);
+  }
+
+  .steps-card {
+    background: var(--white);
+    border-radius: 12px;
+    padding: 22px;
+    margin-top: 24px;
+    border: 1.5px solid var(--black-soft);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .steps-card h3 {
+    color: var(--black);
+    font-size: 1.15rem;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--blue);
+  }
+
+  .steps-list {
+    margin-left: 20px;
+    font-size: 0.94rem;
+    color: var(--black-soft);
+  }
+
+  .steps-list li {
+    margin-bottom: 7px;
+  }
+
+  .empty-state {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 32px;
+    background: var(--white);
+    border: 1.5px dashed var(--border);
+    border-radius: 12px;
+    color: var(--muted);
+    font-weight: 600;
+  }
+
+  /* ===== Footer ===== */
+  footer {
+    background: var(--black);
+    color: var(--white);
+    border-top: 3px solid var(--blue);
+    margin-top: 40px;
+    padding: 26px 16px;
+  }
+
+  .footer-inner {
+    max-width: 1080px;
+    margin: 0 auto;
+    font-size: 0.85rem;
+    text-align: center;
+  }
+
+  .disclaimer {
+    background: var(--black-soft);
+    border: 1px solid rgba(147, 197, 253, 0.35);
+    border-left: 4px solid var(--blue-bright);
+    color: var(--blue-tint-strong);
+    padding: 14px 16px;
+    border-radius: 8px;
+    margin-bottom: 14px;
+    text-align: left;
+    line-height: 1.58;
+  }
+
+  .disclaimer strong {
+    color: var(--white);
+  }
+
+  .disclaimer code {
+    color: var(--blue-light);
+    font-family: Consolas, monospace;
+    font-size: 0.84rem;
+  }
+
+  .footer-copy {
+    color: #cbd5e1;
+  }
+
+  /* ===== Help Modal ===== */
+  .modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(5, 8, 17, 0.72);
+    z-index: 1000;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+
+  .modal-overlay.open {
+    display: flex;
+  }
+
+  .modal-content {
+    background: var(--white);
+    border: 2px solid var(--black-soft);
+    border-top: 6px solid var(--blue);
+    border-radius: 14px;
+    max-width: 720px;
+    width: 100%;
+    max-height: 88vh;
+    overflow-y: auto;
+    padding: 24px;
+    box-shadow: var(--shadow-lg);
+  }
+
+  .modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid var(--border-soft);
+    padding-bottom: 12px;
+    margin-bottom: 16px;
+  }
+
+  .modal-header h2 {
+    color: var(--black);
+    font-size: 1.28rem;
+  }
+
+  .close-btn {
+    background: var(--black-soft);
+    color: var(--white);
+    border: none;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    font-size: 1.25rem;
+    cursor: pointer;
+    font-weight: bold;
+    line-height: 1;
+  }
+  .close-btn:hover {
+    background: var(--blue);
+  }
+
+  .help-step {
+    background: var(--blue-tint);
+    border: 1px solid var(--blue-tint-strong);
+    border-left: 4px solid var(--blue);
+    padding: 12px 14px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    font-size: 0.94rem;
+  }
+
+  .help-step h4 {
+    color: var(--black);
+    margin-bottom: 4px;
+  }
+
+  /* ===== Responsive ===== */
+  @media (max-width: 680px) {
+    .hero-banner {
+      padding: 28px 20px;
+    }
+    .hero-banner h2 {
+      font-size: 1.5rem;
+    }
+    .result-hero .final-date {
+      font-size: 1.65rem;
+    }
+    .nav-bar {
+      width: 100%;
+      order: 3;
+    }
+    .nav-tab {
+      flex: 1;
+      justify-content: center;
+      font-size: 0.82rem;
+      padding: 8px 8px;
+    }
+  }
+
+  /* ===== Print Styles ===== */
+  @media print {
+    header, footer .footer-copy, .sub-topbar, .controls, .finder-actions, .action-row, .no-print, .modal-overlay {
+      display: none !important;
+    }
+    body {
+      background: var(--white);
+      color: var(--black);
+    }
+    footer {
+      background: var(--white);
+      color: var(--black);
+      border-top: 1px solid var(--black);
+      margin-top: 16px;
+      padding: 10px 0;
+    }
+    .disclaimer {
+      background: var(--white);
+      color: var(--black);
+      border: 1px solid var(--black);
+    }
+    .disclaimer strong, .disclaimer code {
+      color: var(--black);
+    }
+    .page-view:not(.active) {
+      display: none !important;
+    }
+    #view-limitation.lim-has-result #calculatorFormCard {
+      display: none !important;
+    }
+    #view-limitation.lim-has-result #resultCard {
+      display: block !important;
+      box-shadow: none;
+    }
+    .card, .remedy-card, .finder-box, .intro-box, .steps-card, .portal-card {
+      box-shadow: none !important;
+      break-inside: avoid;
+    }
+    .result-hero {
+      background: var(--white) !important;
+      color: var(--black) !important;
+      border: 2px solid var(--black);
+    }
+    .result-hero .label, .result-hero .day-name {
+      color: var(--black) !important;
+    }
+    .breakdown-table th {
+      background: var(--surface) !important;
+      color: var(--black) !important;
+      border-bottom: 2px solid var(--black);
+    }
+    .alert-danger, .result-item.r-forum {
+      background: var(--surface) !important;
+      color: var(--black) !important;
+      border: 1.5px solid var(--black) !important;
+    }
+    .result-item.r-forum .r-label {
+      color: var(--black) !important;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="brand" onclick="openView('home')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' ') openView('home')">
+      <div class="brand-mark">⚖️</div>
+      <div>
+        <h1>K M Parmar</h1>
+        <p id="headerSubtitle">ગુજરાત કોર્ટ પોર્ટલ — સમય-મર્યાદા અને હુકમ સામે ઉપાયો</p>
+      </div>
+    </div>
+
+    <nav class="nav-bar" aria-label="Primary navigation">
+      <button type="button" class="nav-tab active" data-view="home" onclick="openView('home')">🏠 હોમ</button>
+      <button type="button" class="nav-tab" data-view="limitation" onclick="openView('limitation')">⏱️ સમય-મર્યાદા</button>
+      <button type="button" class="nav-tab" data-view="remedies" onclick="openView('remedies')">⚖️ હુકમ સામે ઉપાયો</button>
+    </nav>
+
+    <div class="header-actions">
+      <button type="button" class="btn btn-help" onclick="openHelp()">❓ મદદ</button>
+      <button type="button" class="btn btn-print" id="headerPrintBtn" onclick="window.print()" style="display:none;">🖨️ પ્રિન્ટ</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ==================== 1. HOMEPAGE ==================== -->
+  <section id="view-home" class="page-view active">
+    <div class="container">
+      <div class="hero-banner">
+        <span class="hero-pill">ગુજરાતની અદાલતો માટે • એકીકૃત કાયદાકીય પોર્ટલ</span>
+        <h2>ગુજરાત કોર્ટ સમય-મર્યાદા અને હુકમ સામે ઉપાયો માર્ગદર્શિકા</h2>
+        <p>સામાન્ય નાગરિક, વિદ્યાર્થી અને કોર્ટ ઓફિસના પ્રાથમિક સંદર્ભ માટે સરળ ગુજરાતીમાં તૈયાર કરેલ પોર્ટલ. નીચેના બે વિભાગોમાંથી તમારી જરૂરિયાત મુજબ વિભાગ પસંદ કરો.</p>
+      </div>
+
+      <div class="portal-grid">
+        <!-- Card 1: Limitation Calculator (FIRST) -->
+        <article class="portal-card">
+          <div>
+            <div class="portal-card-head">
+              <div class="portal-icon">⏱️</div>
+              <span class="portal-num">વિભાગ 01</span>
+            </div>
+            <h3>સમય-મર્યાદા કેલ્ક્યુલેટર</h3>
+            <span class="portal-en">Gujarat Courts Limitation Calculator</span>
+            <p class="portal-desc">કોઈપણ દીવાની, ફોજદારી અથવા ખાસ કાયદાના કેસ, અપીલ, રિવિઝન કે અરજીની અંતિમ ફાઇલિંગ તારીખ (Last Date of Filing) સરળતાથી ગણો.</p>
+            <ul class="feature-list">
+              <li>✓ દીવાની મૂળ દાવાઓ, અપીલ, રિવિઝન, રિવ્યૂ અને બજવણી</li>
+              <li>✓ ફોજદારી (BNSS Sec. 514), NI Act, Commercial, MACT, RTS</li>
+              <li>✓ સર્ટિફાઈડ કોપી (કલમ 12), સરકારી નોટિસ (કલમ 15(2)), ખોટી કોર્ટ (કલમ 14)</li>
+              <li>✓ રવિવાર, બીજો/ચોથો શનિવાર અને જાહેર રજાનો લાભ (કલમ 4)</li>
+              <li>✓ વિગતવાર બ્રેકડાઉન રિપોર્ટ અને પ્રિન્ટ / PDF સેવ સુવિધા</li>
+            </ul>
+          </div>
+          <button type="button" class="btn btn-primary btn-full" onclick="openView('limitation')">
+            ⏱️ સમય-મર્યાદા કેલ્ક્યુલેટર ખોલો →
+          </button>
+        </article>
+
+        <!-- Card 2: Remedies Against Court Orders (SECOND) -->
+        <article class="portal-card card-alt">
+          <div>
+            <div class="portal-card-head">
+              <div class="portal-icon">⚖️</div>
+              <span class="portal-num">વિભાગ 02</span>
+            </div>
+            <h3>કોર્ટના હુકમ સામે ઉપાયો</h3>
+            <span class="portal-en">Remedies Against Court Orders (Gujarat)</span>
+            <p class="portal-desc">JMFC, Senior Civil Judge, District/Sessions Court કે Special Act ના હુકમ સામે Appeal, Revision કે Review કઈ કોર્ટમાં થાય તે તરત જાણો.</p>
+            <ul class="feature-list">
+              <li>✓ કોર્ટ અને હુકમ પસંદ કરી ઝડપી ઉપાય શોધવાની ડ્રોપડાઉન સુવિધા</li>
+              <li>✓ લાઈવ સર્ચ બોક્સ અને કેટેગરી ટેબ્સ સાથે 34 કાયદાકીય એન્ટ્રીઓ</li>
+              <li>✓ Senior Civil Judge, JMFC, District/Sessions &amp; Special Acts</li>
+              <li>✓ અપીલ, રિવિઝન, રિવ્યૂ અને District vs Sessions સરળ શબ્દકોશ</li>
+              <li>✓ કોર્ટ ઓફિસ માટે ફોરમ નક્કી કરવાની 7 પગલાંની માર્ગદર્શિકા</li>
+            </ul>
+          </div>
+          <button type="button" class="btn btn-black btn-full" onclick="openView('remedies')">
+            ⚖️ કોર્ટના હુકમ સામે ઉપાયો ખોલો →
+          </button>
+        </article>
+      </div>
+
+      <div class="workflow-strip">
+        <h4>💡 બંને સાધનોનો એકસાથે ઉપયોગ કેવી રીતે કરવો?</h4>
+        <div class="workflow-steps">
+          <div class="wf-box">
+            <strong>પગલું 1 — ઉપાય અને કોર્ટ જાણો</strong>
+            સૌપ્રથમ <b>“કોર્ટના હુકમ સામે ઉપાયો”</b> વિભાગમાં જઈને નક્કી કરો કે તમારા હુકમ સામે કયો ઉપાય (Appeal / Revision / Review) અને કઈ કોર્ટ લાગુ પડે છે.
+          </div>
+          <div class="wf-box">
+            <strong>પગલું 2 — છેલ્લી તારીખ ગણો</strong>
+            ત્યારબાદ <b>“સમય-મર્યાદા કેલ્ક્યુલેટર”</b> વિભાગમાં હુકમની તારીખ અને સર્ટિફાઈડ કોપીની વિગત નાખી અંતિમ ફાઇલિંગ તારીખનો રિપોર્ટ પ્રિન્ટ કરો.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 2. LIMITATION CALCULATOR ==================== -->
+  <section id="view-limitation" class="page-view">
+    <div class="container container-narrow">
+
+      <div class="sub-topbar no-print">
+        <button type="button" class="back-btn" onclick="openView('home')">← હોમપેજ પર પાછા જાઓ</button>
+        <span class="section-crumb">વિભાગ 01 • સમય-મર્યાદા કેલ્ક્યુલેટર</span>
+      </div>
+
+      <div class="section-hero-bar">
+        <h2>K M Parmar — Limitation Calculator</h2>
+        <p>ગુજરાતની અદાલતો માટે સમય-મર્યાદા ગણતરી (Civil • Criminal • Special Acts)</p>
+      </div>
+
+      <!-- Main Calculator Form -->
+      <div class="card" id="calculatorFormCard">
+        <h3 class="card-title"><span class="step-badge">1</span> કેસ અને અદાલતની વિગત પસંદ કરો</h3>
+
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="category">બાબતનો પ્રકાર (Category)</label>
+            <select id="category" onchange="updateCaseOptions()">
+              <option value="civil_suit">દીવાની — મૂળ દાવાઓ (Civil Suits)</option>
+              <option value="civil_appeal">દીવાની — અપીલ, રિવિઝન અને અરજીઓ</option>
+              <option value="criminal_cog">ફોજદારી — ગુનાની નોંધ (BNSS Sec. 514)</option>
+              <option value="criminal_appeal">ફોજદારી — અપીલ અને રિવિઝન</option>
+              <option value="special">ખાસ કાયદાઓ (NI Act, Commercial, MACT, Revenue)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="caseType">કેસ / અરજીનો ચોક્કસ પ્રકાર</label>
+            <select id="caseType" onchange="onCaseTypeChange()"></select>
+          </div>
+        </div>
+
+        <div class="case-info-box" id="caseInfoBox"></div>
+
+        <h3 class="card-title"><span class="step-badge">2</span> તારીખની વિગત દાખલ કરો</h3>
+
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="startDate" id="startDateLabel">હુકમની તારીખ / કારણ ઉદ્ભવ્યાની તારીખ</label>
+            <input type="date" id="startDate">
+            <span class="hint">અંગ્રેજી કેલેન્ડર (Gregorian - કલમ 25) મુજબ તારીખ પસંદ કરો. હુકમનો દિવસ આપમેળે બાદ થશે.</span>
+          </div>
+        </div>
+
+        <!-- Optional Certified Copy Section (Section 12) -->
+        <div class="toggle-section" id="copySection">
+          <label class="checkbox-row">
+            <input type="checkbox" id="useCopy" onchange="toggleSection('copyFields', this.checked)">
+            <span>સર્ટિફાઈડ કોપી (પ્રમાણિત નકલ) નો સમય બાદ કરો (કલમ ૧૨)</span>
+          </label>
+          <div class="hint" style="margin-left:28px; margin-top:4px;">અપીલ, રિવિઝન કે રિવ્યૂમાં નકલ મેળવવા લાગેલો સમય (અરજીની તારીખથી નકલ <b>તૈયાર</b> થયાની તારીખ સુધી) બાદ મળે છે.</div>
+          <div class="conditional-fields" id="copyFields">
+            <div class="form-group">
+              <label for="copyApplied">નકલ માટે અરજીની તારીખ</label>
+              <input type="date" id="copyApplied">
+            </div>
+            <div class="form-group">
+              <label for="copyReady">નકલ તૈયાર થયાની તારીખ</label>
+              <input type="date" id="copyReady">
+            </div>
+          </div>
+        </div>
+
+        <!-- Optional Government Notice (Section 15(2) / CPC Sec 80) -->
+        <div class="toggle-section" id="govtNoticeSection">
+          <label class="checkbox-row">
+            <input type="checkbox" id="useGovtNotice">
+            <span>સરકાર સામે દાવો છે? CPC કલમ 80 મુજબ 2 મહિના (60 દિવસ) નોટિસ સમય ઉમેરો (કલમ 15(2))</span>
+          </label>
+        </div>
+
+        <!-- Optional Section 14 Wrong Court -->
+        <div class="toggle-section">
+          <label class="checkbox-row">
+            <input type="checkbox" id="useWrongCourt" onchange="toggleSection('wrongCourtFields', this.checked)">
+            <span>ખોટી કોર્ટમાં સદ્ભાવનાપૂર્વક કેસ ચાલ્યો હતો? (કલમ ૧૪)</span>
+          </label>
+          <div class="conditional-fields" id="wrongCourtFields">
+            <div class="form-group">
+              <label for="wrongStart">ખોટી કોર્ટમાં દાખલ તારીખ</label>
+              <input type="date" id="wrongStart">
+            </div>
+            <div class="form-group">
+              <label for="wrongEnd">કેસ પરત / રદ થયાની તારીખ</label>
+              <input type="date" id="wrongEnd">
+            </div>
+          </div>
+        </div>
+
+        <button type="button" class="btn btn-primary btn-full" onclick="calculateLimitation()">
+          ⚖️ સમય-મર્યાદાની ગણતરી કરો (Calculate)
+        </button>
+      </div>
+
+      <!-- Result Card -->
+      <div class="card" id="resultCard">
+        <h3 class="card-title">📋 ગણતરીનું પરિણામ (Limitation Breakdown Report)</h3>
+
+        <div class="result-hero" id="resultHero">
+          <div class="label">અંતિમ ફાઇલિંગ તારીખ (Last Date of Filing)</div>
+          <div class="final-date" id="finalDateText">--</div>
+          <div class="day-name" id="finalDayText">--</div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="breakdown-table">
+            <thead>
+              <tr>
+                <th style="width:35%;">તબક્કો (Step)</th>
+                <th style="width:40%;">વિગત / લાગુ કાયદો</th>
+                <th style="width:25%;">તારીખ / દિવસો</th>
+              </tr>
+            </thead>
+            <tbody id="breakdownBody"></tbody>
+          </table>
+        </div>
+
+        <div id="warningsArea"></div>
+
+        <div class="action-row no-print">
+          <button type="button" class="btn btn-print" onclick="window.print()">🖨️ પ્રિન્ટ / PDF સેવ કરો</button>
+          <button type="button" class="btn btn-secondary" onclick="resetForm()">🔄 નવી ગણતરી કરો</button>
+          <button type="button" class="btn btn-outline" onclick="openView('remedies')">⚖️ હુકમ સામે ઉપાયો જુઓ →</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 3. COURT ORDER REMEDIES ==================== -->
+  <section id="view-remedies" class="page-view">
+    <div class="container">
+
+      <div class="sub-topbar no-print">
+        <button type="button" class="back-btn" onclick="openView('home')">← હોમપેજ પર પાછા જાઓ</button>
+        <span class="section-crumb">વિભાગ 02 • કોર્ટના હુકમ સામે ઉપાયો</span>
+      </div>
+
+      <div class="section-hero-bar">
+        <h2>K M Parmar — કોર્ટના હુકમ સામે ઉપાયો</h2>
+        <p>JMFC, Senior Civil Judge &amp; District/Sessions Court (ગુજરાત) — સરળ માર્ગદર્શિકા</p>
+      </div>
+
+      <div class="intro-box">
+        <h3>સૌપ્રથમ આ 4 સરળ શબ્દો સમજી લો:</h3>
+        <div class="glossary-grid">
+          <div class="glossary-item"><strong>અપીલ (Appeal):</strong> નીચલી કોર્ટના ચુકાદાથી અસંતુષ્ટ હો તો ઉપલી કોર્ટમાં ફરિયાદ કરવી.</div>
+          <div class="glossary-item"><strong>રિવિઝન (Revision):</strong> જ્યાં અપીલ ન થઈ શકે ત્યાં ગંભીર કાનૂની/હકૂમતની ભૂલ તપાસવા ઉપલી કોર્ટને વિનંતી.</div>
+          <div class="glossary-item"><strong>રિવ્યૂ (Review):</strong> સ્પષ્ટ ભૂલ કે નવો પુરાવો હોય તો <b>એ જ કોર્ટને</b> ચુકાદો ફરી જોવાનું કહેવું.</div>
+          <div class="glossary-item"><strong>District vs Sessions:</strong> સિવિલ કેસમાં જિલ્લા જજ <b>District Judge</b> અને ફોજદારી કેસમાં <b>Sessions Judge</b> કહેવાય.</div>
+        </div>
+      </div>
+
+      <!-- Dropdown Finder Box -->
+      <div class="finder-box">
+        <h3>🧭 ઝડપી ઉપાય શોધો (કોર્ટ અને હુકમ પસંદ કરો)</h3>
+        <div class="finder-grid">
+          <div class="form-group">
+            <label for="courtSelect">1. કોર્ટનો પ્રકાર પસંદ કરો (Type of Court)</label>
+            <select id="courtSelect" class="form-select" onchange="populateOrders()">
+              <option value="sd">Senior Civil Judge (Senior Division) — સિવિલ</option>
+              <option value="jmfc">JMFC / મેજિસ્ટ્રેટ કોર્ટ — ફોજદારી</option>
+              <option value="district">District Judge / Sessions Court</option>
+              <option value="special">ખાસ કાયદાઓ (Special Acts)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="orderSelect">2. હુકમ / ચુકાદો અને કલમ પસંદ કરો (Order / Judgment)</label>
+            <select id="orderSelect" class="form-select" onchange="updateProvisionPreview()"></select>
+          </div>
+        </div>
+
+        <div class="provision-preview" id="provisionPreview">
+          <strong>લાગુ જોગવાઈ (Provision):</strong> અહીં પસંદ કરેલ હુકમની કલમ અને ગુજરાતી વિગત દેખાશે.
+        </div>
+
+        <div class="finder-actions">
+          <button type="button" class="btn btn-primary" onclick="submitFinder()">✅ ઉપાય જુઓ (Submit)</button>
+          <button type="button" class="btn btn-secondary" onclick="resetFinder()">🔄 રીસેટ કરો</button>
+        </div>
+
+        <div class="finder-result" id="finderResult">
+          <h3 style="color: var(--black); font-size: 1.08rem;" id="resTitle">--</h3>
+          <div class="result-grid">
+            <div class="result-item">
+              <div class="r-label">⚖️ ઉપલબ્ધ ઉપાય (Remedy Available)</div>
+              <div id="resRemedy">--</div>
+            </div>
+            <div class="result-item r-forum">
+              <div class="r-label">📍 કઈ કોર્ટમાં અરજી કરવી (Forum)</div>
+              <div id="resForum">--</div>
+            </div>
+            <div class="result-item">
+              <div class="r-label">⏱️ સમય-મર્યાદા (Limitation Period)</div>
+              <div id="resLimit">--</div>
+            </div>
+            <div class="result-item">
+              <div class="r-label">📜 લાગુ કાયદો / કલમ (Section)</div>
+              <div id="resLaw">--</div>
+            </div>
+            <div class="result-item r-note">
+              <div class="r-label">⚠️ મહત્ત્વની નોંધ અને શરતો (Notes)</div>
+              <div id="resNote">--</div>
+            </div>
+          </div>
+          <div class="action-row no-print">
+            <button type="button" class="btn btn-outline" onclick="openView('limitation')">⏱️ સમય-મર્યાદા કેલ્ક્યુલેટરમાં ગણતરી કરો →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Search & Filter Controls -->
+      <div class="controls no-print">
+        <input type="text" id="searchInput" class="search-input" placeholder="🔍 અહીં લખીને શોધો... (દા.ત. જામીન, ચેક, 50 લાખ, ભરણપોષણ, નિર્દોષ, decree, divorce)" oninput="renderCards()">
+        <div class="tabs">
+          <button type="button" class="tab-btn active" onclick="setTab('all', this)">બધા ઉપાયો</button>
+          <button type="button" class="tab-btn" onclick="setTab('sd', this)">Senior Civil Judge</button>
+          <button type="button" class="tab-btn" onclick="setTab('jmfc', this)">JMFC (ફોજદારી)</button>
+          <button type="button" class="tab-btn" onclick="setTab('district', this)">District / Sessions Court</button>
+          <button type="button" class="tab-btn" onclick="setTab('special', this)">ખાસ કાયદાઓ</button>
+        </div>
+      </div>
+
+      <div class="cards-grid" id="cardsContainer"></div>
+
+      <div class="steps-card">
+        <h3>કોર્ટ ઓફિસ માટે ફોરમ નક્કી કરવાની 7 સરળ પગલાંની રીત</h3>
+        <ol class="steps-list">
+          <li>મૂળ હુકમ કઈ કોર્ટનો છે? (JMFC, Senior Civil Judge, Family Court કે District/Sessions Court?)</li>
+          <li>હુકમ કયા કાયદા હેઠળ થયો છે? (CPC, BNSS કે કોઈ વિશેષ કાયદો / Special Act?)</li>
+          <li>હુકમ કયા પ્રકારનો છે? (Decree, Final Order, Interlocutory Order, Conviction કે Acquittal?)</li>
+          <li>કાયદામાં સીધી અપીલની જોગવાઈ છે? હોય તો કઈ કલમ હેઠળ અને કઈ કોર્ટમાં?</li>
+          <li>અપીલ ન હોય તો Revision અથવા Review ઉપલબ્ધ છે? (Interlocutory bar અને બીજી revision નો પ્રતિબંધ તપાસો.)</li>
+          <li>અધિકારક્ષેત્ર (Pecuniary/Territorial Jurisdiction) અને ગુજરાત હાઈકોર્ટના Notifications તપાસો.</li>
+          <li>સમય-મર્યાદા (Limitation), Certified Copy નો સમય (Section 12) અને BNSS Section 531 (01-07-2024 પહેલાંનો કેસ) તપાસો.</li>
+        </ol>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="disclaimer">
+      <strong>મહત્ત્વપૂર્ણ અસ્વીકરણ (Legal Disclaimer):</strong> આ વેબ પોર્ટલ માત્ર સામાન્ય માર્ગદર્શન, શૈક્ષણિક હેતુ અને કોર્ટ ઓફિસના પ્રાથમિક સંદર્ભ માટે છે. તે કાનૂની અભિપ્રાય કે સત્તાવાર પરિપત્રનો વિકલ્પ નથી. આમાં ધ લિમિટેશન એક્ટ, ૧૯૬૩, ભારતીય નાગરિક સુરક્ષા સંહિતા, ૨૦૨૩ (BNSS), CPC અને ગુજરાત હાઈકોર્ટના સામાન્ય નિયમોનો ઉપયોગ થયેલ છે. કોઈપણ વાસ્તવિક ફાઈલમાં અંતિમ નિર્ણય લેતા પહેલાં મૂળ Bare Act, ગુજરાત સરકારનું ગેઝેટ અને સત્તાવાર સ્ત્રોતો (<code>gujarathighcourt.nic.in</code>, <code>indiacode.nic.in</code>, <code>gujarat.dcourts.gov.in</code>) ચકાસવા અને લાયકાત ધરાવતા વકીલની સલાહ લેવી.
+    </div>
+    <p class="footer-copy">© 2026 <strong>K M Parmar</strong> • ગુજરાત કોર્ટ પોર્ટલ (Limitation &amp; Remedies) • સુધારેલી આવૃત્તિ: 22-12-2026</p>
+  </div>
+</footer>
+
+<!-- Unified Context-Aware Help Modal -->
+<div class="modal-overlay" id="helpModal" onclick="if(event.target === this) closeHelp()">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h2 id="helpModalTitle">❓ મદદ</h2>
+      <button type="button" class="close-btn" onclick="closeHelp()" aria-label="બંધ કરો">×</button>
+    </div>
+    <div id="helpModalBody"></div>
+    <div style="text-align:right; margin-top:18px;">
+      <button type="button" class="btn btn-primary" onclick="closeHelp()">સમજાઈ ગયું (બંધ કરો)</button>
+    </div>
+  </div>
+</div>
+
+<script>
+/* =========================================================
+   1. NAVIGATION & CONTEXT-AWARE HELP
+   ========================================================= */
+let currentView = "home";
+
+const viewMeta = {
+  home: {
+    subtitle: "ગુજરાત કોર્ટ પોર્ટલ — સમય-મર્યાદા અને હુકમ સામે ઉપાયો",
+    showPrint: false,
+    helpTitle: "❓ આ પોર્ટલ કેવી રીતે વાપરવું?",
+    helpBody: `
+      <p style="margin-bottom:14px;">આ એકીકૃત પોર્ટલમાં ગુજરાતની અદાલતો માટેના બંને ઉપયોગી સાધનો એકસાથે આપવામાં આવ્યા છે:</p>
+      <div class="help-step">
+        <h4>01. સમય-મર્યાદા કેલ્ક્યુલેટર</h4>
+        <p>હોમપેજ અથવા ઉપરના મેનુમાંથી <b>“⏱️ સમય-મર્યાદા”</b> પસંદ કરો. કેસનો પ્રકાર અને હુકમની તારીખ નાખીને અંતિમ ફાઇલિંગ તારીખ, કોર્ટ રજાઓ (કલમ 4) અને સર્ટિફાઈડ કોપી બાદબાકી (કલમ 12) સાથેનો પ્રિન્ટેબલ રિપોર્ટ મેળવો.</p>
+      </div>
+      <div class="help-step">
+        <h4>02. કોર્ટના હુકમ સામે ઉપાયો</h4>
+        <p>હોમપેજ અથવા ઉપરના મેનુમાંથી <b>“⚖️ હુકમ સામે ઉપાયો”</b> પસંદ કરો. કોર્ટ અને હુકમ પસંદ કરી Appeal / Revision / Review અને યોગ્ય ફોરમ તરત જાણો અથવા સર્ચ બોક્સથી શોધો.</p>
+      </div>
+      <div class="help-step">
+        <h4>03. પાછા જવું અને પ્રિન્ટ</h4>
+        <p>કોઈપણ વિભાગમાંથી ઉપરના <b>“🏠 હોમ”</b> બટન અથવા <b>“← હોમપેજ પર પાછા જાઓ”</b> બટનથી મુખ્ય પેજ પર આવી શકાય છે. દરેક વિભાગમાં <b>“🖨️ પ્રિન્ટ”</b> બટનથી સીધો સ્વચ્છ રિપોર્ટ પ્રિન્ટ થાય છે.</p>
+      </div>
+    `
+  },
+  limitation: {
+    subtitle: "ગુજરાતની અદાલતો માટે સમય-મર્યાદા ગણતરી (Civil • Criminal • Special Acts)",
+    showPrint: true,
+    helpTitle: "❓ આ કેલ્ક્યુલેટર કેવી રીતે વાપરવું?",
+    helpBody: `
+      <p style="margin-bottom:14px;">કાયદાનું ઊંડું જ્ઞાન ન હોય તેવી વ્યક્તિ પણ સરળતાથી સમય-મર્યાદા (છેલ્લી તારીખ) જાણી શકે તે માટે નીચેના ૪ સરળ પગલાં અનુસરો:</p>
+      <div class="help-step">
+        <h4>પગલું ૧: કેસનો પ્રકાર પસંદ કરો</h4>
+        <p>સૌથી પહેલા <b>"બાબતનો પ્રકાર"</b> (દા.ત. દીવાની અપીલ, ફોજદારી અપીલ, ચેક રિટર્ન વગેરે) પસંદ કરો. ત્યારબાદ બાજુના બોક્સમાંથી તમારો ચોક્કસ કેસ પસંદ કરો. તમને નીચેના બોક્સમાં તે કેસ માટે કઈ કોર્ટમાં અરજી થાય અને કેટલો સમય મળે તે સરળ ભાષામાં દેખાશે.</p>
+      </div>
+      <div class="help-step">
+        <h4>પગલું ૨: હુકમની અથવા ઘટનાની તારીખ નાખો</h4>
+        <p>કોર્ટનો હુકમ થયો હોય તે તારીખ (અથવા દાવો કરવાનો હક ઉભો થયો હોય તે તારીખ) કેલેન્ડરમાંથી પસંદ કરો. કાયદા મુજબ (કલમ ૧૨) તે દિવસ આપમેળે બાદ કરી દેવામાં આવે છે.</p>
+      </div>
+      <div class="help-step">
+        <h4>પગલું ૩: વધારાના વિકલ્પો (જો લાગુ પડતા હોય તો)</h4>
+        <ul style="margin-left:18px; font-size:0.93rem;">
+          <li><b>સર્ટિફાઈડ કોપી:</b> જો તમે કોર્ટમાંથી પ્રમાણિત નકલ મેળવી હોય, તો ચેકબોક્સ પર ક્લિક કરીને અરજીની તારીખ અને નકલ <b>તૈયાર થયાની</b> તારીખ નાખો. (નોંધ: નકલ લેવા મોડા ગયા હોવ તો તે મોડા દિવસો બાદ મળતા નથી.)</li>
+          <li><b>સરકાર સામે દાવો:</b> સરકાર સામેના દાવામાં ૨ મહિનાની નોટિસ (CPC કલમ 80) આપી હોય તો ટિક કરો.</li>
+          <li><b>ખોટી કોર્ટ:</b> ભૂલથી ખોટી કોર્ટમાં કેસ ચાલ્યો હોય તો તેની તારીખો નાખી શકો છો.</li>
+        </ul>
+      </div>
+      <div class="help-step">
+        <h4>પગલું ૪: ગણતરી અને પ્રિન્ટ</h4>
+        <p><b>"સમય-મર્યાદાની ગણતરી કરો"</b> બટન દબાવો. જો છેલ્લા દિવસે રવિવાર, બીજો/ચોથો શનિવાર કે જાહેર રજા હશે, તો કેલ્ક્યુલેટર આપમેળે કલમ ૪ મુજબ તેના પછીનો કોર્ટ ખુલતો પ્રથમ દિવસ બતાવશે. તમે <b>"પ્રિન્ટ / PDF સેવ કરો"</b> બટનથી રિપોર્ટ કોર્ટની ફાઈલ માટે કાઢી શકો છો.</p>
+      </div>
+    `
+  },
+  remedies: {
+    subtitle: "JMFC, Senior Civil Judge & District/Sessions Court (ગુજરાત) — સરળ માર્ગદર્શિકા",
+    showPrint: true,
+    helpTitle: "❓ આ પેજ કેવી રીતે વાપરવું?",
+    helpBody: `
+      <div class="help-step">
+        <h4>1. ડ્રોપડાઉનથી ઝડપી ઉપાય</h4>
+        <p>સૌથી ઉપર <b>"કોર્ટનો પ્રકાર"</b> અને <b>"હુકમ / ચુકાદો"</b> પસંદ કરી <b>"ઉપાય જુઓ (Submit)"</b> બટન દબાવો. તરત જ ઉપાય, કોર્ટ, સમય-મર્યાદા અને નોંધ દેખાશે.</p>
+      </div>
+      <div class="help-step">
+        <h4>2. સર્ચ બોક્સ અને કેટેગરી ટેબ્સ</h4>
+        <p>નીચેના સર્ચ બોક્સમાં કોઈ પણ સરળ શબ્દ લખો (જેમ કે <em>ચેક, જામીન, સજા, ભાડા, રદ, અપીલ</em>). તરત જ સંબંધિત કાર્ડ દેખાશે.</p>
+      </div>
+      <div class="help-step">
+        <h4>3. વાદળી બોક્સ અને કાળી કિનારીવાળી નોંધ</h4>
+        <p>વાદળી બોક્સ સીધું જણાવશે કે <strong>કઈ કોર્ટમાં અરજી કરવાની છે</strong>, અને ઘેરી કાળી કિનારીવાળી નોંધમાં કાયદાકીય અપવાદો અથવા ખાસ સાવચેતી લખેલી છે.</p>
+      </div>
+      <div class="help-step">
+        <h4>4. BNSS નોંધ</h4>
+        <p>01-07-2024 થી ફોજદારી કેસોમાં CrPC ના બદલે BNSS, 2023 અમલમાં છે. જૂના પેન્ડિંગ કેસોમાં BNSS Section 531 તપાસવી.</p>
+      </div>
+    `
+  }
+};
+
+function openView(viewName, updateHash = true) {
+  if (!viewMeta[viewName]) viewName = "home";
+  currentView = viewName;
+
+  document.querySelectorAll(".page-view").forEach(el => el.classList.remove("active"));
+  document.getElementById(`view-${viewName}`).classList.add("active");
+
+  document.querySelectorAll(".nav-tab").forEach(btn => {
+    btn.classList.toggle("active", btn.dataset.view === viewName);
+  });
+
+  document.getElementById("headerSubtitle").textContent = viewMeta[viewName].subtitle;
+  document.getElementById("headerPrintBtn").style.display = viewMeta[viewName].showPrint ? "inline-flex" : "none";
+
+  if (updateHash && window.location.hash !== `#${viewName}`) {
+    window.location.hash = viewName;
+  }
+
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function openHelp() {
+  const meta = viewMeta[currentView] || viewMeta.home;
+  document.getElementById("helpModalTitle").textContent = meta.helpTitle;
+  document.getElementById("helpModalBody").innerHTML = meta.helpBody;
+  document.getElementById("helpModal").classList.add("open");
+}
+
+function closeHelp() {
+  document.getElementById("helpModal").classList.remove("open");
+}
+
+document.addEventListener("keydown", function(e) {
+  if (e.key === "Escape") closeHelp();
+});
+
+window.addEventListener("hashchange", function() {
+  const hashView = window.location.hash.replace("#", "").trim();
+  if (viewMeta[hashView] && hashView !== currentView) {
+    openView(hashView, false);
+  }
+});
+
+/* =========================================================
+   2. LIMITATION CALCULATOR DATA & LOGIC
+   ========================================================= */
+const caseData = {
+  civil_suit: [
+    {
+      id: "money_recovery",
+      name: "પૈસાની વસૂલાત (Money Recovery)",
+      court: "સિવિલ કોર્ટ / સિનિયર ડિવિઝન",
+      law: "આર્ટિકલ 19 થી 28",
+      unit: "years", value: 3,
+      startLabel: "પૈસા આપ્યાની અથવા પરત આપવાના કરારની તારીખ",
+      desc: "જ્યારે પૈસા આપવામાં આવ્યા હોય અથવા કરાર મુજબ પરત આપવાના હોય ત્યારથી ૩ વર્ષ.",
+      sec5Allowed: false,
+      note: "મૂળ દાવામાં (Suit) વિલંબ માફી (કલમ 5) લાગુ પડતી નથી. જો દેવાદારે 3 વર્ષ પહેલાં લેખિત સ્વીકૃતિ (કલમ 18) કે અંશતઃ ચુકવણી (કલમ 19) કરી હોય, તો તે તારીખથી નવા 3 વર્ષ ગણાય."
+    },
+    {
+      id: "specific_perf",
+      name: "કરારના પાલન (Specific Performance)",
+      court: "સિવિલ કોર્ટ / સિનિયર ડિવિઝન",
+      law: "આર્ટિકલ 54",
+      unit: "years", value: 3,
+      startLabel: "કરાર પાલનની નક્કી તારીખ / ઇનકારની તારીખ",
+      desc: "કરારના પાલન માટે નક્કી કરેલી તારીખથી, અથવા તારીખ ન હોય તો ઇનકારની જાણ થાય ત્યારથી ૩ વર્ષ.",
+      sec5Allowed: false
+    },
+    {
+      id: "possession",
+      name: "મકાન/જમીનનો કબજો (Possession based on Title)",
+      court: "સિવિલ કોર્ટ / સિનિયર ડિવિઝન",
+      law: "આર્ટિકલ 65",
+      unit: "years", value: 12,
+      startLabel: "પ્રતિવાદીનો કબજો વિરુદ્ધ (Adverse) થયાની તારીખ",
+      desc: "જ્યારે પ્રતિવાદીનો કબજો વાદીના હકની વિરુદ્ધ (Adverse Possession) થાય ત્યારથી ૧૨ વર્ષ.",
+      sec5Allowed: false
+    },
+    {
+      id: "cancellation",
+      name: "દસ્તાવેજ રદ કરવા (Cancellation of Instrument)",
+      court: "સિવિલ કોર્ટ / સિનિયર ડિવિઝન",
+      law: "આર્ટિકલ 59",
+      unit: "years", value: 3,
+      startLabel: "દસ્તાવેજ રદ કરવા લાયક હોવાની જાણ થયાની તારીખ",
+      desc: "જ્યારે દસ્તાવેજ રદ કરવા લાયક છે તેવી જાણ વાદીને થાય ત્યારથી ૩ વર્ષ (કલમ 17 મુજબ છેતરપિંડીની જાણથી).",
+      sec5Allowed: false
+    },
+    {
+      id: "declaration",
+      name: "ઘોષણાત્મક દાવો (Declaration Suit)",
+      court: "સિવિલ કોર્ટ / સિનિયર ડિવિઝન",
+      law: "આર્ટિકલ 58",
+      unit: "years", value: 3,
+      startLabel: "દાવો કરવાનો હક પ્રથમવાર ઉભો થયાની તારીખ",
+      desc: "જ્યારે દાવો કરવાનો હક (Right to sue) પ્રથમ વખત ઉભો થાય ત્યારથી ૩ વર્ષ.",
+      sec5Allowed: false
+    },
+    {
+      id: "mortgage_redemp",
+      name: "ગીરો મિલકત છોડાવવા (Redemption of Mortgage)",
+      court: "સિવિલ કોર્ટ / સિનિયર ડિવિઝન",
+      law: "આર્ટિકલ 61",
+      unit: "years", value: 30,
+      startLabel: "ગીરો છોડાવવાનો હક ઉભો થયાની તારીખ",
+      desc: "જ્યારે ગીરો છોડાવવાનો હક ઉભો થાય ત્યારથી ૩૦ વર્ષ.",
+      sec5Allowed: false
+    },
+    {
+      id: "govt_suit",
+      name: "સરકાર વિરુદ્ધ / દ્વારા દાવો (Adverse Possession)",
+      court: "સિવિલ કોર્ટ / હાઈકોર્ટ",
+      law: "આર્ટિકલ 112",
+      unit: "years", value: 30,
+      startLabel: "સમય-મર્યાદા શરૂ થયાની તારીખ",
+      desc: "સરકારને લગતી બાબતમાં સમય-મર્યાદા ૩૦ વર્ષ છે.",
+      sec5Allowed: false
+    }
+  ],
+  civil_appeal: [
+    {
+      id: "appeal_district",
+      name: "સિવિલ જજના હુકમ/હુકમનામા સામે અપીલ",
+      court: "ડિસ્ટ્રિક્ટ કોર્ટ",
+      law: "આર્ટિકલ 116(b)",
+      unit: "days", value: 30,
+      startLabel: "હુકમ / હુકમનામાની તારીખ",
+      desc: "ડિસ્ટ્રિક્ટ કોર્ટમાં અપીલ કરવાની સમય-મર્યાદા ૩૦ દિવસ છે.",
+      sec5Allowed: true
+    },
+    {
+      id: "appeal_hc",
+      name: "સિનિયર ડિવિઝન / ડિસ્ટ્રિક્ટ કોર્ટ સામે અપીલ",
+      court: "ગુજરાત હાઈકોર્ટ",
+      law: "આર્ટિકલ 116(a)",
+      unit: "days", value: 90,
+      startLabel: "હુકમ / હુકમનામાની તારીખ",
+      desc: "ગુજરાત હાઈકોર્ટમાં અપીલ કરવાની સમય-મર્યાદા ૯૦ દિવસ છે.",
+      sec5Allowed: true
+    },
+    {
+      id: "civil_revision",
+      name: "સિવિલ રિવિઝન (CPC Sec. 115)",
+      court: "ગુજરાત હાઈકોર્ટ",
+      law: "આર્ટિકલ 131",
+      unit: "days", value: 90,
+      startLabel: "હુકમની તારીખ",
+      desc: "ગુજરાત હાઈકોર્ટમાં સિવિલ રિવિઝન માટે ૯૦ દિવસ.",
+      sec5Allowed: true
+    },
+    {
+      id: "review",
+      name: "હુકમનું પુનરાવલોકન (Review - Order 47)",
+      court: "તે જ કોર્ટમાં",
+      law: "આર્ટિકલ 124",
+      unit: "days", value: 30,
+      startLabel: "હુકમ / હુકમનામાની તારીખ",
+      desc: "તે જ કોર્ટમાં રિવ્યૂ અરજી માટે ૩૦ દિવસ.",
+      sec5Allowed: true
+    },
+    {
+      id: "exparte",
+      name: "એકતરફી હુકમનામું રદ કરવા (Order 9 Rule 13)",
+      court: "તે જ કોર્ટમાં",
+      law: "આર્ટિકલ 123",
+      unit: "days", value: 30,
+      startLabel: "હુકમનામાની તારીખ (અથવા સમન્સ ન બજ્યા હોય તો જાણની તારીખ)",
+      desc: "એકતરફી હુકમનામું રદ કરાવવા માટે ૩૦ દિવસ.",
+      sec5Allowed: true
+    },
+    {
+      id: "heirs",
+      name: "વારસદારોને જોડવાની અરજી (Order 22)",
+      court: "જે કોર્ટમાં કેસ ચાલતો હોય ત્યાં",
+      law: "આર્ટિકલ 120",
+      unit: "days", value: 90,
+      startLabel: "પક્ષકારના મૃત્યુની તારીખ",
+      desc: "વારસદારોને જોડવાની અરજી ૯૦ દિવસમાં કરવી.",
+      sec5Allowed: true
+    },
+    {
+      id: "execution",
+      name: "હુકમનામાની બજવણી (Execution Petition)",
+      court: "સંબંધિત સિવિલ કોર્ટ",
+      law: "આર્ટિકલ 136",
+      unit: "years", value: 12,
+      startLabel: "હુકમનામું બજવણી લાયક થયાની તારીખ",
+      desc: "હુકમનામાની બજવણી માટે ૧૨ વર્ષ.",
+      sec5Allowed: false,
+      note: "બજવણીની અરજીમાં (Execution Petition - Order 21) કલમ 5 હેઠળ વિલંબ માફી મળતી નથી."
+    },
+    {
+      id: "lpa",
+      name: "લેટર્સ પેટન્ટ અપીલ (LPA)",
+      court: "ગુજરાત હાઈકોર્ટ (ડિવિઝન બેન્ચ)",
+      law: "આર્ટિકલ 117",
+      unit: "days", value: 30,
+      startLabel: "સિંગલ જજના હુકમની તારીખ",
+      desc: "હાઈકોર્ટના સિંગલ જજના હુકમ સામે LPA માટે ૩૦ દિવસ.",
+      sec5Allowed: true
+    }
+  ],
+  criminal_cog: [
+    {
+      id: "fine_only",
+      name: "ફક્ત દંડની સજા હોય તેવા ગુના",
+      court: "JMFC / CJM કોર્ટ",
+      law: "BNSS Sec. 514 (CrPC 468)",
+      unit: "months", value: 6,
+      startLabel: "ગુનો બન્યાની તારીખ",
+      desc: "ચાર્જશીટ કે ફરિયાદની નોંધ લેવાની સમય-મર્યાદા ૬ મહિના.",
+      sec5Allowed: true
+    },
+    {
+      id: "up_to_1yr",
+      name: "૧ વર્ષ સુધીની કેદની સજા હોય તેવા ગુના",
+      court: "JMFC / CJM કોર્ટ",
+      law: "BNSS Sec. 514 (CrPC 468)",
+      unit: "years", value: 1,
+      startLabel: "ગુનો બન્યાની તારીખ",
+      desc: "ચાર્જશીટ કે ફરિયાદની નોંધ લેવાની સમય-મર્યાદા ૧ વર્ષ.",
+      sec5Allowed: true
+    },
+    {
+      id: "1_to_3yr",
+      name: "૧ થી ૩ વર્ષ સુધીની કેદની સજા હોય તેવા ગુના",
+      court: "JMFC / CJM કોર્ટ",
+      law: "BNSS Sec. 514 (CrPC 468)",
+      unit: "years", value: 3,
+      startLabel: "ગુનો બન્યાની તારીખ",
+      desc: "ચાર્જશીટ કે ફરિયાદની નોંધ લેવાની સમય-મર્યાદા ૩ વર્ષ.",
+      sec5Allowed: true
+    }
+  ],
+  criminal_appeal: [
+    {
+      id: "crim_app_cjm",
+      name: "CJM / JMFC ની સજા સામે અપીલ",
+      court: "સેશન્સ કોર્ટ (ડિસ્ટ્રિક્ટ કોર્ટ)",
+      law: "આર્ટિકલ 115(b)(ii)",
+      unit: "days", value: 30,
+      startLabel: "સજા / હુકમની તારીખ",
+      desc: "મેજિસ્ટ્રેટ કોર્ટની સજા સામે સેશન્સ કોર્ટમાં ૩૦ દિવસ.",
+      sec5Allowed: true
+    },
+    {
+      id: "crim_app_sessions",
+      name: "સેશન્સ કોર્ટની સજા સામે અપીલ",
+      court: "ગુજરાત હાઈકોર્ટ",
+      law: "આર્ટિકલ 115(b)(i)",
+      unit: "days", value: 60,
+      startLabel: "સજા / હુકમની તારીખ",
+      desc: "સેશન્સ કોર્ટની સજા સામે ગુજરાત હાઈકોર્ટમાં ૬૦ દિવસ.",
+      sec5Allowed: true
+    },
+    {
+      id: "crim_app_death",
+      name: "મૃત્યુદંડની સજા સામે અપીલ",
+      court: "ગુજરાત હાઈકોર્ટ",
+      law: "આર્ટિકલ 115(a)",
+      unit: "days", value: 30,
+      startLabel: "સજા / હુકમની તારીખ",
+      desc: "મૃત્યુદંડની સજા સામે ૩૦ દિવસ.",
+      sec5Allowed: true
+    },
+    {
+      id: "crim_acquittal",
+      name: "નિર્દોષ છોડી મૂકવા (Acquittal) સામે સરકારની અપીલ",
+      court: "ગુજરાત હાઈકોર્ટ",
+      law: "આર્ટિકલ 114(a)",
+      unit: "days", value: 90,
+      startLabel: "હુકમની તારીખ",
+      desc: "નિર્દોષ છુટકારા સામે સરકારની અપીલ માટે ૯૦ દિવસ.",
+      sec5Allowed: true
+    },
+    {
+      id: "crim_rev",
+      name: "ફોજદારી રિવિઝન (BNSS 438 / CrPC 397)",
+      court: "સેશન્સ કોર્ટ અથવા હાઈકોર્ટ",
+      law: "આર્ટિકલ 131",
+      unit: "days", value: 90,
+      startLabel: "હુકમની તારીખ",
+      desc: "ફોજદારી રિવિઝન માટે ૯૦ દિવસ.",
+      sec5Allowed: true
+    }
+  ],
+  special: [
+    {
+      id: "ni_notice",
+      name: "ચેક રિટર્ન — ડિમાન્ડ નોટિસ મોકલવા (NI Act 138)",
+      court: "નોટિસ તબક્કો",
+      law: "NI Act, Sec. 138(b)",
+      unit: "days", value: 30,
+      startLabel: "બેંકમાંથી ચેક રિટર્ન થયાની જાણ થયાની તારીખ",
+      desc: "બેંકમાંથી ચેક રિટર્ન મેમો મળ્યાની જાણ થયેથી ૩૦ દિવસમાં નોટિસ મોકલવી.",
+      sec5Allowed: false
+    },
+    {
+      id: "ni_complaint",
+      name: "ચેક રિટર્ન — કોર્ટમાં ફરિયાદ (15 દિવસ પૂરા થયા પછી)",
+      court: "JMFC / CJM કોર્ટ",
+      law: "NI Act, Sec. 142(b)",
+      unit: "months", value: 1,
+      startLabel: "નોટિસ મળ્યાના 15 દિવસ પૂરા થયાની તારીખ",
+      desc: "નોટિસના ૧૫ દિવસ પૂરા થયાના બીજા દિવસથી ૧ મહિનામાં ફરિયાદ દાખલ કરવી. યોગ્ય કારણ હોય તો વિલંબ માફીની અરજી થઈ શકે છે.",
+      sec5Allowed: true
+    },
+    {
+      id: "commercial_appeal",
+      name: "કોમર્શિયલ કોર્ટ — અપીલ (Sec. 13)",
+      court: "કોમર્શિયલ એપેલેટ ડિવિઝન / હાઈકોર્ટ",
+      law: "Commercial Courts Act, Sec. 13",
+      unit: "days", value: 60,
+      startLabel: "હુકમ કે હુકમનામાની તારીખ",
+      desc: "કોમર્શિયલ કોર્ટના હુકમ સામે ૬૦ દિવસમાં અપીલ.",
+      sec5Allowed: true
+    },
+    {
+      id: "commercial_ws",
+      name: "કોમર્શિયલ કોર્ટ — જવાબ રજૂ કરવા (મહત્તમ)",
+      court: "કોમર્શિયલ કોર્ટ",
+      law: "CPC Order 8 Rule 1 (Amended)",
+      unit: "days", value: 120,
+      startLabel: "સમન્સ બજ્યાની તારીખ",
+      desc: "સમન્સ બજ્યાથી મહત્તમ ૧૨૦ દિવસ (ત્યારબાદ જવાબ રજૂ કરવાનો હક જતો રહે છે).",
+      sec5Allowed: false
+    },
+    {
+      id: "mact_claim",
+      name: "મોટર અકસ્માત વળતર — ક્લેમ પિટિશન",
+      court: "MACT ટ્રિબ્યુનલ",
+      law: "MV Act, Sec. 166(3) (2019)",
+      unit: "months", value: 6,
+      startLabel: "અકસ્માત થયાની તારીખ",
+      desc: "૨૦૧૯ના સુધારા મુજબ અકસ્માતના ૬ મહિના. (આ જોગવાઈ અંગે સુપ્રીમ કોર્ટમાં સુનાવણી ચાલી રહી હોવાથી વકીલની સલાહ લેવી.)",
+      sec5Allowed: false
+    },
+    {
+      id: "mact_appeal",
+      name: "MACT એવોર્ડ સામે અપીલ",
+      court: "ગુજરાત હાઈકોર્ટ",
+      law: "MV Act, Sec. 173",
+      unit: "days", value: 90,
+      startLabel: "એવોર્ડની તારીખ",
+      desc: "ટ્રિબ્યુનલના એવોર્ડ સામે ૯૦ દિવસ.",
+      sec5Allowed: true
+    },
+    {
+      id: "family_appeal",
+      name: "ફેમિલી કોર્ટના હુકમ સામે અપીલ",
+      court: "ગુજરાત હાઈકોર્ટ",
+      law: "Family Courts Act, Sec. 19(3)",
+      unit: "days", value: 30,
+      startLabel: "હુકમ / હુકમનામાની તારીખ",
+      desc: "ગુજરાત હાઈકોર્ટના ચુકાદાઓ મુજબ ફેમિલી કોર્ટના હુકમ સામે ૩૦ દિવસ.",
+      sec5Allowed: true
+    },
+    {
+      id: "consumer_complaint",
+      name: "ગ્રાહક સુરક્ષા — મૂળ ફરિયાદ",
+      court: "જિલ્લા/રાજ્ય ગ્રાહક કમિશન",
+      law: "Consumer Protection Act, Sec. 69",
+      unit: "years", value: 2,
+      startLabel: "ફરિયાદનું કારણ ઉદ્ભવ્યાની તારીખ",
+      desc: "કારણ ઉદ્ભવ્યાની તારીખથી ૨ વર્ષ.",
+      sec5Allowed: true
+    },
+    {
+      id: "consumer_appeal",
+      name: "ગ્રાહક સુરક્ષા — જિલ્લા ફોરમ સામે અપીલ",
+      court: "રાજ્ય કમિશન",
+      law: "Consumer Protection Act, Sec. 41",
+      unit: "days", value: 45,
+      startLabel: "હુકમની તારીખ",
+      desc: "જિલ્લા ફોરમના હુકમ સામે ૪૫ દિવસ.",
+      sec5Allowed: true
+    },
+    {
+      id: "rts_appeal",
+      name: "મહેસૂલી (RTS) — મામલતદાર સામે અપીલ",
+      court: "પ્રાંત અધિકારી (SDO)",
+      law: "Gujarat Land Revenue Code / RTS",
+      unit: "days", value: 60,
+      startLabel: "હુકમની / જાણની તારીખ",
+      desc: "મામલતદારના હુકમ સામે પ્રાંત અધિકારીને ૬૦ દિવસમાં અપીલ.",
+      sec5Allowed: true
+    },
+    {
+      id: "rts_rev",
+      name: "મહેસૂલી (RTS) — પ્રાંત અધિકારી સામે રિવિઝન",
+      court: "કલેક્ટરશ્રી",
+      law: "Gujarat Land Revenue Code / RTS",
+      unit: "days", value: 60,
+      startLabel: "હુકમની તારીખ",
+      desc: "પ્રાંત અધિકારીના હુકમ સામે કલેક્ટરમાં ૬૦ દિવસમાં રિવિઝન.",
+      sec5Allowed: true
+    },
+    {
+      id: "arbitration_34",
+      name: "આર્બિટ્રેશન એવોર્ડ રદ કરવાની અરજી (Sec. 34)",
+      court: "સિવિલ / કોમર્શિયલ કોર્ટ",
+      law: "Arbitration Act, Sec. 34(3)",
+      unit: "months", value: 3,
+      startLabel: "એવોર્ડ મળ્યાની તારીખ",
+      desc: "૩ મહિના + કોર્ટની મંજૂરીથી મહત્તમ ૩૦ દિવસ વધારે. ત્યારબાદ કલમ 5 લાગુ પડતી નથી.",
+      sec5Allowed: false,
+      note: "મહત્તમ ૩ મહિના + ૩૦ દિવસથી ૧ દિવસ પણ મોડું થાય તો કોર્ટ પાસે વિલંબ માફ કરવાની સત્તા નથી."
+    }
+  ]
+};
+
+// Sample Public Court Holidays in Gujarat (2026) — verify against official annual notification
+const gujaratCourtHolidays = new Set([
+  "2026-01-14", // Uttarayan
+  "2026-01-15", // Vasi Uttarayan
+  "2026-01-26", // Republic Day
+  "2026-03-04", // Dhuleti
+  "2026-04-14", // Dr. Ambedkar Jayanti
+  "2026-08-15", // Independence Day
+  "2026-10-02", // Gandhi Jayanti
+  "2026-10-20", // Dussehra
+  "2026-11-08", // Diwali
+  "2026-11-09", // New Year
+  "2026-11-10", // Bhai Dooj
+  "2026-12-25"  // Christmas
+]);
+
+const gujaratiDays = ["રવિવાર", "સોમવાર", "મંગળવાર", "બુધવાર", "ગુરુવાર", "શુક્રવાર", "શનિવાર"];
+
+function updateCaseOptions() {
+  const cat = document.getElementById("category").value;
+  const select = document.getElementById("caseType");
+  select.innerHTML = "";
+  caseData[cat].forEach((item, idx) => {
+    const opt = document.createElement("option");
+    opt.value = idx;
+    opt.textContent = item.name;
+    select.appendChild(opt);
+  });
+  onCaseTypeChange();
+}
+
+function onCaseTypeChange() {
+  const cat = document.getElementById("category").value;
+  const idx = document.getElementById("caseType").value;
+  const item = caseData[cat][idx];
+
+  document.getElementById("startDateLabel").textContent = item.startLabel;
+  const unitGuj = item.unit === "days" ? "દિવસ" : item.unit === "months" ? "મહિના" : "વર્ષ";
+
+  document.getElementById("caseInfoBox").innerHTML = `
+    <strong>અદાલત:</strong> ${item.court} &nbsp;|&nbsp;
+    <strong>લાગુ કાયદો:</strong> ${item.law} &nbsp;|&nbsp;
+    <strong>સમય-મર્યાદા:</strong> ${item.value} ${unitGuj}<br>
+    <span>${item.desc}</span>
+  `;
+}
+
+function toggleSection(id, show) {
+  const el = document.getElementById(id);
+  el.classList.toggle("active", show);
+}
+
+function parseDateLocal(str) {
+  const [y, m, d] = str.split("-").map(Number);
+  return new Date(y, m - 1, d);
+}
+
+function formatDateDDMMYYYY(d) {
+  const dd = String(d.getDate()).padStart(2, "0");
+  const mm = String(d.getMonth() + 1).padStart(2, "0");
+  const yyyy = d.getFullYear();
+  return `${dd}-${mm}-${yyyy}`;
+}
+
+function toISO(d) {
+  const dd = String(d.getDate()).padStart(2, "0");
+  const mm = String(d.getMonth() + 1).padStart(2, "0");
+  const yyyy = d.getFullYear();
+  return `${yyyy}-${mm}-${dd}`;
+}
+
+function addDays(date, days) {
+  const d = new Date(date.getTime());
+  d.setDate(d.getDate() + days);
+  return d;
+}
+
+// End-of-Month safe addMonths (Section 25 Gregorian Calendar)
+function addMonths(date, months) {
+  const d = new Date(date.getTime());
+  const targetMonth = d.getMonth() + months;
+  const day = d.getDate();
+  d.setDate(1);
+  d.setMonth(targetMonth);
+  const maxDay = new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate();
+  d.setDate(Math.min(day, maxDay));
+  return d;
+}
+
+function diffDays(d1, d2) {
+  const utc1 = Date.UTC(d1.getFullYear(), d1.getMonth(), d1.getDate());
+  const utc2 = Date.UTC(d2.getFullYear(), d2.getMonth(), d2.getDate());
+  return Math.round((utc2 - utc1) / 86400000);
+}
+
+function isCourtHoliday(d) {
+  const day = d.getDay();
+  if (day === 0) return "રવિવાર";
+  if (day === 6) {
+    const nthSat = Math.ceil(d.getDate() / 7);
+    if (nthSat === 2) return "બીજો શનિવાર";
+    if (nthSat === 4) return "ચોથો શનિવાર";
+  }
+  if (gujaratCourtHolidays.has(toISO(d))) return "જાહેર રજા";
+  return null;
+}
+
+function calculateLimitation() {
+  const startStr = document.getElementById("startDate").value;
+  if (!startStr) {
+    alert("કૃપા કરીને હુકમની / ઘટનાની તારીખ પસંદ કરો.");
+    return;
+  }
+
+  const cat = document.getElementById("category").value;
+  const idx = document.getElementById("caseType").value;
+  const item = caseData[cat][idx];
+
+  const startDate = parseDateLocal(startStr);
+  let current = new Date(startDate.getTime());
+  const rows = [];
+  const warnings = [];
+
+  rows.push({
+    step: "શરૂઆતની તારીખ (Section 12(1))",
+    detail: item.startLabel + " (આ દિવસ ગણતરીમાંથી બાદ થાય છે)",
+    value: formatDateDDMMYYYY(startDate)
+  });
+
+  let periodLabel = "";
+  if (item.unit === "days") {
+    current = addDays(current, item.value);
+    periodLabel = `+ ${item.value} દિવસ`;
+  } else if (item.unit === "months") {
+    current = addMonths(current, item.value);
+    periodLabel = `+ ${item.value} મહિના`;
+  } else if (item.unit === "years") {
+    current = addMonths(current, item.value * 12);
+    periodLabel = `+ ${item.value} વર્ષ`;
+  }
+
+  rows.push({
+    step: "નિયત સમય-મર્યાદા",
+    detail: `${item.law} મુજબ`,
+    value: `${periodLabel} → ${formatDateDDMMYYYY(current)}`
+  });
+
+  if (document.getElementById("useCopy").checked) {
+    const appStr = document.getElementById("copyApplied").value;
+    const readyStr = document.getElementById("copyReady").value;
+    if (appStr && readyStr) {
+      const appDate = parseDateLocal(appStr);
+      const readyDate = parseDateLocal(readyStr);
+      if (readyDate < appDate) {
+        alert("નકલ તૈયાર થયાની તારીખ અરજીની તારીખથી પહેલાંની ન હોઈ શકે.");
+        return;
+      }
+      let copyDays = diffDays(appDate, readyDate) + 1;
+      let noteSameDay = "";
+      if (appStr === startStr) {
+        copyDays -= 1;
+        noteSameDay = " (હુકમના દિવસે જ અરજી હોવાથી બેવડી બાદબાકી ટાળી)";
+      }
+      current = addDays(current, copyDays);
+      rows.push({
+        step: "સર્ટિફાઈડ કોપી બાદ (કલમ 12)",
+        detail: `${formatDateDDMMYYYY(appDate)} થી ${formatDateDDMMYYYY(readyDate)}${noteSameDay}`,
+        value: `+ ${copyDays} દિવસ → ${formatDateDDMMYYYY(current)}`
+      });
+    }
+  }
+
+  if (document.getElementById("useGovtNotice").checked) {
+    current = addDays(current, 60);
+    rows.push({
+      step: "સરકારી નોટિસ (કલમ 15(2) / CPC 80)",
+      detail: "2 મહિનાની કાયદેસરની નોટિસનો સમય ઉમેર્યો",
+      value: `+ 60 દિવસ → ${formatDateDDMMYYYY(current)}`
+    });
+  }
+
+  if (document.getElementById("useWrongCourt").checked) {
+    const wStartStr = document.getElementById("wrongStart").value;
+    const wEndStr = document.getElementById("wrongEnd").value;
+    if (wStartStr && wEndStr) {
+      const wStart = parseDateLocal(wStartStr);
+      const wEnd = parseDateLocal(wEndStr);
+      if (wEnd >= wStart) {
+        const wDays = diffDays(wStart, wEnd) + 1;
+        current = addDays(current, wDays);
+        rows.push({
+          step: "ખોટી કોર્ટનો સમય બાદ (કલમ 14)",
+          detail: `${formatDateDDMMYYYY(wStart)} થી ${formatDateDDMMYYYY(wEnd)}`,
+          value: `+ ${wDays} દિવસ → ${formatDateDDMMYYYY(current)}`
+        });
+      }
+    }
+  }
+
+  let holidayShift = 0;
+  const skippedReasons = [];
+  while (true) {
+    const reason = isCourtHoliday(current);
+    if (!reason) break;
+    skippedReasons.push(`${formatDateDDMMYYYY(current)} (${reason})`);
+    current = addDays(current, 1);
+    holidayShift++;
+  }
+
+  if (holidayShift > 0) {
+    rows.push({
+      step: "કોર્ટ રજાનો લાભ (કલમ 4)",
+      detail: `રજાઓ: ${skippedReasons.join(", ")}`,
+      value: `+ ${holidayShift} દિવસ → ${formatDateDDMMYYYY(current)}`
+    });
+  }
+
+  rows.push({
+    step: "અંતિમ ફાઇલિંગ તારીખ",
+    detail: `${gujaratiDays[current.getDay()]} (કોર્ટ ખુલતો દિવસ)`,
+    value: formatDateDDMMYYYY(current),
+    isFinal: true
+  });
+
+  document.getElementById("breakdownBody").innerHTML = rows.map(r => `
+    <tr class="${r.isFinal ? 'final-row' : ''}">
+      <td>${r.step}</td>
+      <td>${r.detail}</td>
+      <td>${r.value}</td>
+    </tr>
+  `).join("");
+
+  document.getElementById("finalDateText").textContent = formatDateDDMMYYYY(current);
+  document.getElementById("finalDayText").textContent = `વાર: ${gujaratiDays[current.getDay()]} | ${item.court}`;
+
+  if (item.sec5Allowed) {
+    warnings.push(`<div class="alert alert-info">✅ <b>કલમ 5 (વિલંબ માફી):</b> જો આ તારીખ વીતી જાય, તો 'યોગ્ય કારણ' (Sufficient Cause) દર્શાવીને વિલંબ માફીની અરજી (Delay Condonation) કરી શકાય છે.</div>`);
+  } else {
+    warnings.push(`<div class="alert alert-danger">⚠️ <b>મહત્વની ચેતવણી:</b> આ કેસ/અરજીમાં સામાન્ય રીતે <b>કલમ 5 (વિલંબ માફી) લાગુ પડતી નથી.</b> તેથી અંતિમ તારીખ પહેલાં જ દાખલ કરવું જરૂરી છે.</div>`);
+  }
+
+  if (item.note) {
+    warnings.push(`<div class="alert alert-warning">ℹ️ <b>ખાસ નોંધ:</b> ${item.note}</div>`);
+  }
+
+  document.getElementById("warningsArea").innerHTML = warnings.join("");
+
+  const resultCard = document.getElementById("resultCard");
+  resultCard.style.display = "block";
+  document.getElementById("view-limitation").classList.add("lim-has-result");
+  resultCard.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+function resetForm() {
+  document.getElementById("startDate").value = "";
+  document.getElementById("copyApplied").value = "";
+  document.getElementById("copyReady").value = "";
+  document.getElementById("wrongStart").value = "";
+  document.getElementById("wrongEnd").value = "";
+  document.getElementById("useCopy").checked = false;
+  toggleSection("copyFields", false);
+  document.getElementById("useGovtNotice").checked = false;
+  document.getElementById("useWrongCourt").checked = false;
+  toggleSection("wrongCourtFields", false);
+  document.getElementById("resultCard").style.display = "none";
+  document.getElementById("view-limitation").classList.remove("lim-has-result");
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+/* =========================================================
+   3. COURT ORDER REMEDIES DATA & LOGIC
+   ========================================================= */
+const remedies = [
+  // Senior Civil Judge
+  {
+    group: "sd", badge: "Senior Civil Judge", badgeClass: "badge-civil",
+    title: "મૂળ દાવાનો અંતિમ ચુકાદો (Decree) — મૂલ્ય ₹50 લાખથી ઓછું",
+    law: "CPC S.96; Gujarat Civil Courts Act S.15(2)",
+    remedy: "First Appeal (પ્રથમ અપીલ)",
+    forum: "સંબંધિત District Court / District Judge",
+    limit: "સામાન્ય રીતે 30 દિવસ (Art. 116(b))",
+    note: "16-09-2019 ના ગુજરાત હાઈકોર્ટ Notification મુજબ ₹50 લાખની મર્યાદા (prospective). Consent decree સામે અપીલ નથી (S.96(3))."
+  },
+  {
+    group: "sd", badge: "Senior Civil Judge", badgeClass: "badge-civil",
+    title: "મૂળ દાવાનો અંતિમ ચુકાદો (Decree) — મૂલ્ય ₹50 લાખ અથવા તેથી વધુ",
+    law: "CPC S.96; Gujarat Civil Courts Act S.15(2)",
+    remedy: "First Appeal (પ્રથમ અપીલ)",
+    forum: "Gujarat High Court",
+    limit: "સામાન્ય રીતે 90 દિવસ (Art. 116(a))",
+    note: "16-09-2019 પહેલાંના ચુકાદાઓ માટે જૂની સ્થિતિ તપાસવી. Pleadings અને relief મુજબ મૂલ્ય ગણાય."
+  },
+  {
+    group: "sd", badge: "Senior Civil Judge", badgeClass: "badge-civil",
+    title: "Ex-parte Decree (સામેવાળાની ગેરહાજરીમાં ચુકાદો)",
+    law: "CPC O.IX R.13 અથવા S.96(2)",
+    remedy: "રદ કરવાની અરજી (O.IX R.13) અથવા First Appeal (S.96(2))",
+    forum: "અરજી: એ જ કોર્ટ | અપીલ: District / High Court",
+    limit: "30 દિવસ (Art. 123); સમન્સ ન મળ્યું હોય તો જાણથી",
+    note: "બંને ઉપાયો એકસાથે વાપરતા પહેલાં res judicata અને limitation ની અસર તપાસવી."
+  },
+  {
+    group: "sd", badge: "Senior Civil Judge", badgeClass: "badge-civil",
+    title: "Plaint Reject (દાવો પ્રાથમિક તબક્કે નામંજૂર)",
+    law: "CPC O.VII R.11; S.2(2)",
+    remedy: "First Appeal (Decree સમાન ગણાય)",
+    forum: "યોગ્ય District Court / Gujarat High Court",
+    limit: "30 દિવસ (District) / 90 દિવસ (High Court)",
+    note: "Plaint Rejection એ Order નથી પણ Decree ગણાય છે."
+  },
+  {
+    group: "sd", badge: "Senior Civil Judge", badgeClass: "badge-civil",
+    title: "Plaint Return (દાવો યોગ્ય કોર્ટમાં રજૂ કરવા પરત)",
+    law: "CPC O.VII R.10; O.XLIII R.1(a)",
+    remedy: "Appeal from Order",
+    forum: "યોગ્ય District Court / Gujarat High Court",
+    limit: "30 / 90 દિવસ (ફોરમ મુજબ)",
+    note: "O.VII R.10A ની પ્રક્રિયા અનુસરાઈ હોય તો અપવાદ લાગુ પડી શકે."
+  },
+  {
+    group: "sd", badge: "Senior Civil Judge", badgeClass: "badge-civil",
+    title: "મનાઈ હુકમ (Temporary Injunction), Receiver, Remand વગેરે હુકમ",
+    law: "CPC S.104; O.XLIII R.1",
+    remedy: "Appeal from Order",
+    forum: "યોગ્ય District Court / High Court (S.106 મુજબ)",
+    limit: "30 / 90 દિવસ",
+    note: "દરેક વચગાળાના હુકમ સામે અપીલ નથી; માત્ર O.XLIII R.1 માં જણાવેલા હુકમ જ. S.104(2) મુજબ બીજી અપીલ નથી."
+  },
+  {
+    group: "sd", badge: "Senior Civil Judge", badgeClass: "badge-civil",
+    title: "ચુકાદામાં સ્પષ્ટ ભૂલ કે નવો પુરાવો (Review)",
+    law: "CPC S.114; O.XLVII R.1",
+    remedy: "Review Application (પુનર્વિચાર અરજી)",
+    forum: "એ જ કોર્ટ (જેણે હુકમ કર્યો હોય)",
+    limit: "30 દિવસ (Art. 124)",
+    note: "રિવ્યૂ એ અપીલનો વિકલ્પ નથી."
+  },
+  {
+    group: "sd", badge: "Senior Civil Judge", badgeClass: "badge-civil",
+    title: "અધિકારક્ષેત્રની ગંભીર ભૂલ (જ્યાં અપીલ ઉપલબ્ધ ન હોય)",
+    law: "CPC S.115 / Constitution Art. 227",
+    remedy: "Civil Revision અથવા Supervisory Petition",
+    forum: "Gujarat High Court",
+    limit: "Revision: 90 દિવસ (Art. 131)",
+    note: "Art. 226/227 એ અસાધારણ દેખરેખી સત્તા છે, નિયમિત અપીલ નથી."
+  },
+  {
+    group: "sd", badge: "Senior Civil Judge", badgeClass: "badge-civil",
+    title: "હુકમનામાની બજવણી (Execution Proceedings)",
+    law: "CPC S.47; O.XXI R.58, 97–103",
+    remedy: "Executing Court નો નિર્ણય; અમુક હુકમો Decree સમાન",
+    forum: "પ્રથમ Executing Court; ત્યારબાદ અપીલપાત્ર હોય તો Appellate Court",
+    limit: "હુકમનામાના અમલ માટે 12 વર્ષ (Art. 136)",
+    note: "Execution ના દરેક હુકમ સામે અપીલ નથી; ચોક્કસ Rule તપાસવો."
+  },
+
+  // JMFC
+  {
+    group: "jmfc", badge: "JMFC (ફોજદારી)", badgeClass: "badge-criminal",
+    title: "JMFC દ્વારા આરોપીને દોષિત ઠરાવવો (Conviction)",
+    law: "BNSS S.415(3)",
+    remedy: "Criminal Appeal",
+    forum: "Sessions Court",
+    limit: "સામાન્ય રીતે 30 દિવસ (Art. 115)*",
+    note: "એક જ ટ્રાયલમાં કોઈને 7 વર્ષથી વધુ સજા થઈ હોય તો S.415(2) હેઠળ High Court નો માર્ગ લાગુ થઈ શકે. S.416 (guilty plea) અને S.417 (petty case) અપવાદ તપાસવા."
+  },
+  {
+    group: "jmfc", badge: "JMFC (ફોજદારી)", badgeClass: "badge-criminal",
+    title: "આરોપી નિર્દોષ છૂટે (Acquittal) — કોણ અપીલ કરે છે તેના આધારે",
+    law: "BNSS S.419 તથા S.413 Proviso",
+    remedy: "Acquittal Appeal / Special Leave",
+    forum: "DM નિર્દેશિત (cognizable/non-bailable): Sessions | State/Private Complainant: High Court | Victim: જ્યાં conviction અપીલ જાય ત્યાં",
+    limit: "Private: 60 દિવસ | Public Servant: 6 મહિના | State: સામાન્ય રીતે 90 દિવસ*",
+    note: "Private Complainant એ High Court માં Special Leave લેવી જરૂરી (S.419(4))."
+  },
+  {
+    group: "jmfc", badge: "JMFC (ફોજદારી)", badgeClass: "badge-criminal",
+    title: "ઓછી સજા સામે સરકારની અપીલ (Inadequate Sentence)",
+    law: "BNSS S.418",
+    remedy: "Criminal Appeal",
+    forum: "Sessions Court (Magistrate ની સજા માટે)",
+    limit: "લાગુ પડતી કાયદાકીય મર્યાદા*",
+    note: "સજા વધારતા પહેલાં આરોપીને સાંભળવાની તક આપવી જરૂરી."
+  },
+  {
+    group: "jmfc", badge: "JMFC (ફોજદારી)", badgeClass: "badge-criminal",
+    title: "ફરિયાદ નામંજૂર (Complaint Dismissal) કે Process Issue",
+    law: "BNSS S.226 / S.227; S.438, 440, 442",
+    remedy: "Criminal Revision (S.227 માં મર્યાદિત કિસ્સામાં S.528)",
+    forum: "Sessions Court અથવા Gujarat High Court",
+    limit: "લાગુ કાયદા મુજબ ચકાસવું*",
+    note: "S.438(2) મુજબ interlocutory order સામે revision નથી. S.440(3) મુજબ બીજી revision નથી."
+  },
+  {
+    group: "jmfc", badge: "JMFC (ફોજદારી)", badgeClass: "badge-criminal",
+    title: "Discharge Order (ટ્રાયલ પહેલાં મુક્ત કરવું)",
+    law: "BNSS S.262 (Police) / S.268 (Complaint)",
+    remedy: "Criminal Revision (જ્યાં maintainable હોય)",
+    forum: "Sessions Court અથવા Gujarat High Court",
+    limit: "લાગુ કાયદા મુજબ ચકાસવું*",
+    note: "સીધી અપીલ નથી; હુકમની અંતિમતા અને Special Act તપાસવો."
+  },
+  {
+    group: "jmfc", badge: "JMFC (ફોજદારી)", badgeClass: "badge-criminal",
+    title: "જામીન અરજી નામંજૂર (Bail Rejection) / આગોતરા જામીન",
+    law: "BNSS S.480, S.482, S.483",
+    remedy: "Bail Application",
+    forum: "JMFC રદ કરે તો Sessions Court; ત્યારબાદ High Court | Anticipatory: Sessions / High Court",
+    limit: "નિશ્ચિત સમય-મર્યાદા નથી",
+    note: "Bail cancellation માટે S.480(5) / S.483(3) લાગુ પડે છે."
+  },
+  {
+    group: "jmfc", badge: "JMFC (ફોજદારી)", badgeClass: "badge-criminal",
+    title: "સજા સ્થગિત કરવી (Suspension of Sentence)",
+    law: "BNSS S.430",
+    remedy: "Suspension / Bail Pending Appeal અરજી",
+    forum: "જે Appellate Court માં અપીલ પેન્ડિંગ હોય તે કોર્ટ",
+    limit: "અપીલ પેન્ડિંગ હોય ત્યારે",
+    note: "S.430(3) મુજબ સજા કરનાર કોર્ટ મર્યાદિત શરતોમાં ટૂંકા ગાળાના જામીન આપી શકે."
+  },
+  {
+    group: "jmfc", badge: "JMFC (ફોજદારી)", badgeClass: "badge-criminal",
+    title: "શાંતિ માટે Security Order / Surety Rejection",
+    law: "BNSS S.136, S.140, S.414",
+    remedy: "Statutory Appeal",
+    forum: "Sessions Court",
+    limit: "લાગુ કાયદા મુજબ*",
+    note: "S.414 ના અપવાદો (proviso) તપાસવા."
+  },
+  {
+    group: "jmfc", badge: "JMFC (ફોજદારી)", badgeClass: "badge-criminal",
+    title: "ભરણપોષણનો હુકમ (Maintenance)",
+    law: "BNSS S.144 / S.147",
+    remedy: "Criminal Revision (જ્યાં maintainable હોય)",
+    forum: "Sessions Court અથવા Gujarat High Court",
+    limit: "લાગુ કાયદા મુજબ*",
+    note: "સીધી અપીલ નથી; મૂળ હુકમ અને enforcement હુકમ (S.147) અલગ ઓળખવા."
+  },
+
+  // District / Sessions Court
+  {
+    group: "district", badge: "District Judge (Civil)", badgeClass: "badge-district",
+    title: "District Judge નો મૂળ સિવિલ ચુકાદો (Original Suit Decree)",
+    law: "CPC S.96; Gujarat Civil Courts Act S.15(1)",
+    remedy: "First Appeal",
+    forum: "Gujarat High Court",
+    limit: "90 દિવસ (Art. 116(a))",
+    note: "Ex-parte decree સામે પણ S.96(2) થી અપીલ; Consent decree સામે નહીં."
+  },
+  {
+    group: "district", badge: "District Judge (Civil)", badgeClass: "badge-district",
+    title: "District Court નો First Appeal નો ચુકાદો",
+    law: "CPC S.100",
+    remedy: "Second Appeal (માત્ર Substantial Question of Law હોય તો)",
+    forum: "Gujarat High Court",
+    limit: "90 દિવસ (Art. 116(a))",
+    note: "માત્ર હકીકતો અંગે મતભેદ હોય તો Second Appeal થઈ શકતી નથી."
+  },
+  {
+    group: "district", badge: "District Judge (Civil)", badgeClass: "badge-district",
+    title: "District Court નો Appeal from Order (S.104) નો ચુકાદો",
+    law: "CPC S.104(2)",
+    remedy: "બીજી અપીલ ઉપલબ્ધ નથી",
+    forum: "મર્યાદિત શરતોમાં S.115 / Art. 227 — Gujarat High Court",
+    limit: "—",
+    note: "બીજી અપીલ પર સ્પષ્ટ પ્રતિબંધ છે."
+  },
+  {
+    group: "district", badge: "Sessions Judge (Criminal)", badgeClass: "badge-district",
+    title: "Sessions Court દ્વારા Conviction / સજા / Acquittal",
+    law: "BNSS S.415(2), S.418, S.419, S.413 proviso",
+    remedy: "Criminal Appeal",
+    forum: "Gujarat High Court",
+    limit: "Conviction: 60 દિવસ* | Private Acquittal Special Leave: 60 દિવસ / 6 મહિના*",
+    note: "State acquittal appeal માટે High Court ની Leave જરૂરી."
+  },
+  {
+    group: "district", badge: "Sessions Judge (Criminal)", badgeClass: "badge-district",
+    title: "Sessions Court નો Criminal Appeal કે Revision નો અંતિમ ચુકાદો",
+    law: "BNSS S.438(3); Constitution Art. 136",
+    remedy: "બીજી નિયમિત Appeal કે Revision નથી",
+    forum: "અસાધારણ કિસ્સામાં Supreme Court (Art. 136 SLP)",
+    limit: "—",
+    note: "એ જ પક્ષકાર High Court માં બીજી revision કરી શકતો નથી."
+  },
+  {
+    group: "district", badge: "Sessions Judge (Criminal)", badgeClass: "badge-district",
+    title: "Sessions Court દ્વારા Bail Reject (Regular / Anticipatory)",
+    law: "BNSS S.482 / S.483",
+    remedy: "Bail Application",
+    forum: "Gujarat High Court",
+    limit: "નિશ્ચિત સમય-મર્યાદા નથી",
+    note: "ગંભીર અધિકારક્ષેત્ર/દુરુપયોગના કેસમાં BNSS S.528 નો મર્યાદિત ઉપાય."
+  },
+
+  // Special Acts
+  {
+    group: "special", badge: "Special Act", badgeClass: "badge-special",
+    title: "ચેક બાઉન્સ (NI Act S.138 Conviction)",
+    law: "NI Act S.138, S.148; BNSS S.415(3)",
+    remedy: "Criminal Appeal",
+    forum: "Sessions Court",
+    limit: "30 દિવસ*",
+    note: "S.148 હેઠળ Appellate Court ઓછામાં ઓછા 20% deposit નો આદેશ આપી શકે. S.143A interim compensation આપમેળે અપીલપાત્ર નથી."
+  },
+  {
+    group: "special", badge: "Special Act", badgeClass: "badge-special",
+    title: "ઘરેલુ હિંસા (Domestic Violence Act)",
+    law: "PWDVA, 2005 — S.29",
+    remedy: "Statutory Appeal",
+    forum: "Sessions Court",
+    limit: "30 દિવસ (હુકમ serve થયાની પાછળની તારીખથી)",
+    note: "Sessions Court ના appeal ચુકાદા સામે બીજી statutory appeal નથી."
+  },
+  {
+    group: "special", badge: "Special Act", badgeClass: "badge-special",
+    title: "હિન્દુ લગ્ન કાયદો (HMA) — Decree vs વચગાળાનું ભરણપોષણ",
+    law: "HMA S.28(1),(2),(4) & S.24",
+    remedy: "Decree / S.25-26 non-interim: Appeal | S.24 interim: સીધી અપીલ નહીં",
+    forum: "લાગુ Appellate Court (Family Court હોય તો S.19 હેઠળ High Court)",
+    limit: "HMA: 90 દિવસ | Family Court Act S.19: 30 દિવસ",
+    note: "Family Court એ હુકમ કર્યો છે કે Senior Civil Judge એ તે ખાસ તપાસવું."
+  },
+  {
+    group: "special", badge: "Special Act", badgeClass: "badge-special",
+    title: "Family Courts Act — ભરણપોષણના હુકમો",
+    law: "Family Courts Act, 1984 — S.19(2),(4)",
+    remedy: "બિન-વચગાળાના હુકમની રિવિઝનલ તપાસ",
+    forum: "Gujarat High Court",
+    limit: "30 દિવસ (સામાન્ય S.19 અપીલ માટે)",
+    note: "જૂના CrPC Chapter IX maintenance orders માટે સામાન્ય અપીલનો નિયમ લાગુ પડતો નથી."
+  },
+  {
+    group: "special", badge: "Special Act", badgeClass: "badge-special",
+    title: "SC/ST (Atrocities) Act — ચુકાદો / જામીન હુકમ",
+    law: "SC/ST Act S.14A",
+    remedy: "Statutory Appeal",
+    forum: "Gujarat High Court",
+    limit: "90 દિવસ (મહત્તમ 180 દિવસ સુધી વિલંબ માફ થઈ શકે)",
+    note: "180 દિવસ પછી અપીલ સ્વીકારવાની સ્પષ્ટ મનાઈ છે."
+  },
+  {
+    group: "special", badge: "Special Act", badgeClass: "badge-special",
+    title: "POCSO Act / NDPS Act — Special Court ના ચુકાદા",
+    law: "POCSO S.31 / NDPS S.36B",
+    remedy: "Appeal / Revision",
+    forum: "Gujarat High Court",
+    limit: "લાગુ જોગવાઈ મુજબ*",
+    note: "Special Court ની વિશેષ જોગવાઈઓ પહેલાં તપાસવી."
+  },
+  {
+    group: "special", badge: "Special Act", badgeClass: "badge-special",
+    title: "મોટર અકસ્માત વળતર (MACT Award)",
+    law: "MV Act S.173",
+    remedy: "Statutory Appeal",
+    forum: "Gujarat High Court",
+    limit: "90 દિવસ",
+    note: "₹1 લાખથી ઓછા વિવાદિત રકમના Award સામે અપીલનો પ્રતિબંધ છે."
+  },
+  {
+    group: "special", badge: "Special Act", badgeClass: "badge-special",
+    title: "Commercial Courts Act — નિર્ધારિત ચુકાદા/હુકમ",
+    law: "Commercial Courts Act S.13",
+    remedy: "Commercial Appeal",
+    forum: "Commercial Appellate Court / Gujarat High Court (Commercial Appellate Division)",
+    limit: "60 દિવસ",
+    note: "અદાલતના સ્તર મુજબ ફોરમ નક્કી થાય છે."
+  },
+  {
+    group: "special", badge: "Special Act", badgeClass: "badge-special",
+    title: "Arbitration and Conciliation Act (S.9 / S.34)",
+    law: "Arbitration Act S.37",
+    remedy: "Statutory Appeal (માત્ર નિર્ધારિત હુકમો સામે)",
+    forum: "Gujarat High Court (District Court ના હુકમ સામે, જ્યાં લાગુ હોય)",
+    limit: "લાગુ જોગવાઈ / Commercial Act મુજબ",
+    note: "દરેક વચગાળાના હુકમ સામે અપીલ નથી."
+  },
+  {
+    group: "special", badge: "Special Act", badgeClass: "badge-special",
+    title: "Succession, Guardianship, Divorce (SCJ પાસે)",
+    law: "Gujarat Civil Courts Act S.24",
+    remedy: "Special Act & S.24(2) મુજબ",
+    forum: "સોંપણીનો Order અને 16-09-2019 Notification મુજબ",
+    limit: "સંબંધિત Special Act મુજબ",
+    note: "High Court ના order થી District Judge ની સત્તા SCJ ને સોંપાઈ હોય ત્યારે જ લાગુ."
+  }
+];
+
+function populateOrders() {
+  const court = document.getElementById("courtSelect").value;
+  const orderSelect = document.getElementById("orderSelect");
+  orderSelect.innerHTML = "";
+
+  remedies.forEach((item, index) => {
+    if (item.group === court) {
+      const opt = document.createElement("option");
+      opt.value = index;
+      opt.textContent = `${item.title} (${item.law})`;
+      orderSelect.appendChild(opt);
+    }
+  });
+  updateProvisionPreview();
+  document.getElementById("finderResult").classList.remove("show");
+}
+
+function updateProvisionPreview() {
+  const idx = document.getElementById("orderSelect").value;
+  const item = remedies[idx];
+  if (!item) return;
+  document.getElementById("provisionPreview").innerHTML = `
+    <strong>લાગુ જોગવાઈ (Provision):</strong> ${item.law} — ${item.title}
+  `;
+}
+
+function submitFinder() {
+  const idx = document.getElementById("orderSelect").value;
+  const item = remedies[idx];
+  if (!item) return;
+
+  document.getElementById("resTitle").textContent = `${item.badge}: ${item.title}`;
+  document.getElementById("resRemedy").textContent = item.remedy;
+  document.getElementById("resForum").textContent = item.forum;
+  document.getElementById("resLimit").textContent = item.limit;
+  document.getElementById("resLaw").textContent = item.law;
+  document.getElementById("resNote").textContent = item.note || "કોઈ ખાસ અપવાદ નોંધેલ નથી; મૂળ Bare Act તપાસવો.";
+
+  document.getElementById("finderResult").classList.add("show");
+}
+
+function resetFinder() {
+  document.getElementById("courtSelect").value = "sd";
+  populateOrders();
+  document.getElementById("finderResult").classList.remove("show");
+}
+
+let currentTab = "all";
+
+function setTab(tab, btn) {
+  currentTab = tab;
+  document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+  btn.classList.add("active");
+  renderCards();
+}
+
+function renderCards() {
+  const q = document.getElementById("searchInput").value.trim().toLowerCase();
+  const container = document.getElementById("cardsContainer");
+
+  const filtered = remedies.filter(item => {
+    const matchTab = currentTab === "all" || item.group === currentTab;
+    const text = (item.title + " " + item.law + " " + item.remedy + " " + item.forum + " " + item.note + " " + item.badge).toLowerCase();
+    return matchTab && (!q || text.includes(q));
+  });
+
+  if (filtered.length === 0) {
+    container.innerHTML = `<div class="empty-state">કોઈ પરિણામ મળ્યું નથી. બીજો શબ્દ લખીને શોધો.</div>`;
+    return;
+  }
+
+  container.innerHTML = filtered.map(item => `
+    <div class="remedy-card">
+      <div class="badge-row">
+        <span class="badge ${item.badgeClass}">${item.badge}</span>
+        <span class="law-tag">${item.law}</span>
+      </div>
+      <h3>${item.title}</h3>
+      <div class="info-row"><strong>શું કરી શકાય (ઉપાય):</strong> ${item.remedy}</div>
+      <div class="info-row forum-highlight">📍 કઈ કોર્ટમાં: ${item.forum}</div>
+      <div class="info-row"><strong>⏱️ સમય-મર્યાદા:</strong> ${item.limit}</div>
+      ${item.note ? `<div class="note-box">⚠️ ${item.note}</div>` : ""}
+    </div>
+  `).join("");
+}
+
+/* =========================================================
+   4. INITIALIZATION
+   ========================================================= */
+updateCaseOptions();
+populateOrders();
+renderCards();
+
+const initialHash = window.location.hash.replace("#", "").trim();
+if (viewMeta[initialHash]) {
+  openView(initialHash, false);
+} else {
+  openView("home", false);
+}
+</script>
+</body>
+</html>
